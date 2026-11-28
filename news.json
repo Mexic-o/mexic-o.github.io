@@ -1,9 +1,16 @@
 {
   "maj": "2026-11-28",
-  "maj_heure": "09:09",
+  "maj_heure": "18:43",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-11-28",
+      "titre": "Luminosity remporte Stake Ranked Episode 6",
+      "resume": "Stake Ranked Episode 6, c'est terminé à Barcelona : Luminosity s'impose en finale contre Sangal.",
+      "categorie": "resultats",
+      "tier": "Tier 1"
+    },
     {
       "date": "2026-11-27",
       "titre": "kraghen passe sur le banc chez 9INE",
@@ -99,13 +106,6 @@
     {
       "date": "2026-11-24",
       "titre": "CeRq quitte Without a Roof",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-24",
-      "titre": "ztr passe sur le banc chez FOKUS",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"

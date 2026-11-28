@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2026-11-28",
+      "cle": "res|Stake Ranked Episode 6|Luminosity",
+      "titre": "Luminosity remporte Stake Ranked Episode 6",
+      "resume": "Stake Ranked Episode 6, c'est terminé à Barcelona : Luminosity s'impose en finale contre Sangal.",
+      "categorie": "resultats",
+      "tier": "Tier 1"
+    },
+    {
       "date": "2026-11-27",
       "cle": "tr|kraghen|9INE|9INE|banc",
       "titre": "kraghen passe sur le banc chez 9INE",
@@ -223,7 +231,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "09:09",
+  "maj_heure": "18:43",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
