@@ -168,19 +168,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-22",
-      "cle": "res|BLAST Rivals Fall 2026|FURIA",
-      "titre": "FURIA remporte BLAST Rivals Fall 2026",
-      "resume": "BLAST Rivals Fall, c'est terminé à Chek Lap Kok : FURIA s'impose en finale contre Spirit. Victoire 3 à 0, avec Ancient, Dust2 et Mirage pour FURIA. C'est son troisième titre de l'année.",
-      "categorie": "resultats",
-      "tier": "Tier 1",
-      "cartes": [
-        "Ancient 13-11",
-        "Dust2 13-5",
-        "Mirage 13-8"
-      ]
     }
   ],
   "agenda": [
@@ -221,8 +208,8 @@
       "tournoi": "dès le 3 décembre"
     }
   ],
-  "maj": "2026-11-28",
-  "collecte": "2026-11-28",
+  "maj": "2026-11-29",
+  "collecte": "2026-11-29",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -231,7 +218,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "22:54",
+  "maj_heure": "08:47",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
