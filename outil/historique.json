@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2026-11-29",
+      "cle": "tr|myltsi||HYPERSPIRIT|",
+      "titre": "myltsi rejoint HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-11-28",
       "cle": "res|Stake Ranked Episode 6|Luminosity",
       "titre": "Luminosity remporte Stake Ranked Episode 6",
@@ -218,7 +226,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "08:47",
+  "maj_heure": "19:01",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

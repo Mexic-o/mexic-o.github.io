@@ -1,9 +1,16 @@
 {
   "maj": "2026-11-29",
-  "maj_heure": "08:47",
+  "maj_heure": "19:01",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-11-29",
+      "titre": "myltsi rejoint HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-11-28",
       "titre": "Luminosity remporte Stake Ranked Episode 6",
@@ -99,13 +106,6 @@
     {
       "date": "2026-11-24",
       "titre": "oSee rejoint Without a Roof",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-24",
-      "titre": "CeRq quitte Without a Roof",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
