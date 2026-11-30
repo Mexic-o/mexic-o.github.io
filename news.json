@@ -1,6 +1,6 @@
 {
-  "maj": "2026-11-29",
-  "maj_heure": "22:55",
+  "maj": "2026-11-30",
+  "maj_heure": "09:47",
   "semaine": "",
   "video": "",
   "articles": [
@@ -120,15 +120,15 @@
     },
     {
       "groupe": "En cours",
+      "jour": "2026-11-30",
+      "equipes": "Journey Winter 2026",
+      "tournoi": "jusqu'au 5 décembre · Stockholm"
+    },
+    {
+      "groupe": "En cours",
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-11-30",
-      "equipes": "Journey Winter 2026",
-      "tournoi": "dès le 30 novembre · Stockholm"
     },
     {
       "groupe": "À venir",
