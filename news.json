@@ -1,9 +1,16 @@
 {
-  "maj": "2026-11-30",
-  "maj_heure": "23:46",
+  "maj": "2026-12-01",
+  "maj_heure": "05:53",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-01",
+      "titre": "rendysky passe d'ex-6666 à HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-11-30",
       "titre": "SINNERS remporte RUSH:Brno 2026",
@@ -96,24 +103,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-24",
-      "titre": "PGL Major Singapore 2026 a commencé",
-      "resume": "Le tournoi se joue à Kallang, jusqu'au 13 décembre, 1 250 000 $ en jeu.",
-      "categorie": "resultats",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-11-24",
-      "titre": "PRIVATE remporte CCT Europe 2026 Series #13",
-      "resume": "Du côté de l'édition 13 de CCT Europe, c'est PRIVATE qui l'emporte face à Virtus.pro. Victoire 2 à 0, avec Ancient et Mirage pour PRIVATE.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 13-9",
-        "Mirage 13-5"
-      ]
     }
   ],
   "matchs": [
@@ -134,12 +123,6 @@
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-01",
-      "equipes": "CCT Europe 2026 Series #16",
-      "tournoi": "dès le 1er décembre"
     },
     {
       "groupe": "À venir",
