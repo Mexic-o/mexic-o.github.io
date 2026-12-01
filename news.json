@@ -1,9 +1,27 @@
 {
   "maj": "2026-12-01",
-  "maj_heure": "05:53",
+  "maj_heure": "17:22",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-01",
+      "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
+      "resume": "Virtus.pro remporte l'édition 14 de NODWIN Clutch, face à Betclic Apogee en finale. Victoire 2 à 0, avec Cache et Mirage pour Virtus.pro.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Cache 13-10",
+        "Mirage 22-20"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Mise à jour CS2 du 23 novembre",
+      "resume": "Côté jeu, mise à jour de CS2 le 23 novembre, avec des retouches sur Cobblestone.",
+      "categorie": "maj",
+      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+    },
     {
       "date": "2026-12-01",
       "titre": "rendysky passe d'ex-6666 à HYPERSPIRIT",
@@ -96,13 +114,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
-    },
-    {
-      "date": "2026-11-25",
-      "titre": "Moseyuh passe sur le banc chez TYLOO",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": [
