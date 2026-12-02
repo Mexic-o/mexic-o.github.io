@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-02",
-  "maj_heure": "13:38",
+  "maj_heure": "22:49",
   "semaine": "",
   "video": "",
   "articles": [
@@ -28,6 +28,20 @@
     {
       "date": "2026-12-02",
       "titre": "ragga quitte Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "SHiNE passe de G2 Ares à HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "3gl et ChildKing passent de Rare Atom à Avengers",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
@@ -100,20 +114,6 @@
       "resume": "Stake Ranked Episode 6, c'est terminé à Barcelona : Luminosity s'impose en finale contre Sangal.",
       "categorie": "resultats",
       "tier": "Tier 1"
-    },
-    {
-      "date": "2026-11-27",
-      "titre": "kraghen passe sur le banc chez 9INE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-27",
-      "titre": "Krad rejoint ASTRAL",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": [

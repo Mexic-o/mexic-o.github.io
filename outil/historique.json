@@ -33,6 +33,22 @@
       "tier": "Tier 2"
     },
     {
+      "date": "2026-12-02",
+      "cle": "tr|SHiNE|G2 Ares|HYPERSPIRIT|",
+      "titre": "SHiNE passe de G2 Ares à HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "cle": "tr|3gl et ChildKing|Rare Atom|Avengers|",
+      "titre": "3gl et ChildKing passent de Rare Atom à Avengers",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-01",
       "cle": "res|NODWIN Clutch Series #14|Virtus.pro",
       "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
@@ -192,7 +208,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "13:38",
+  "maj_heure": "22:49",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
