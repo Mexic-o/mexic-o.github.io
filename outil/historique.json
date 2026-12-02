@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "date": "2026-12-02",
+      "cle": "tr|mopoz, dav1g +2|Iberian Soul|KOI|",
+      "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "cle": "tr|djL et repk3ys|Iberian Soul|KOI|coach",
+      "titre": "djL et repk3ys deviennent les coachs de KOI",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "cle": "tr|hfah|BRUTE|HYPERSPIRIT|",
+      "titre": "hfah passe de BRUTE à HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "cle": "tr|ragga|Aimclub|libre|",
+      "titre": "ragga quitte Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-01",
       "cle": "res|NODWIN Clutch Series #14|Virtus.pro",
       "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
@@ -116,22 +148,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-25",
-      "cle": "tr|cmtry|Astralis|FUT|banc",
-      "titre": "cmtry passe sur le banc chez Astralis",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-11-25",
-      "cle": "tr|Moseyuh|TYLOO|TYLOO|banc",
-      "titre": "Moseyuh passe sur le banc chez TYLOO",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [
@@ -166,8 +182,8 @@
       "tournoi": "dès le 3 décembre"
     }
   ],
-  "maj": "2026-12-01",
-  "collecte": "2026-12-01",
+  "maj": "2026-12-02",
+  "collecte": "2026-12-02",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -176,7 +192,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "17:22",
+  "maj_heure": "08:06",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

@@ -1,9 +1,37 @@
 {
-  "maj": "2026-12-01",
-  "maj_heure": "17:22",
+  "maj": "2026-12-02",
+  "maj_heure": "08:06",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-02",
+      "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "djL et repk3ys deviennent les coachs de KOI",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "hfah passe de BRUTE à HYPERSPIRIT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "ragga quitte Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-01",
       "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
@@ -86,34 +114,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-27",
-      "titre": "Boye passe de BBL à ASTRAL",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-27",
-      "titre": "cej0t passe de Phantom à ASTRAL",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-27",
-      "titre": "L1haNg passe de Rare Atom à TYLOO",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-25",
-      "titre": "cmtry passe sur le banc chez Astralis",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
     }
   ],
   "matchs": [
