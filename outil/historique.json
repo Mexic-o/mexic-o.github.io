@@ -1,6 +1,21 @@
 {
   "articles": [
     {
+      "date": "2026-12-03",
+      "cle": "tr|Tatu|paiN|paiN|banc",
+      "titre": "Tatu passe sur le banc chez paiN",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-03",
+      "cle": "tr|fr3nd|Wildcard|PURE|banc",
+      "titre": "fr3nd passe sur le banc chez Wildcard",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-02",
       "cle": "tr|mopoz, dav1g +2|Iberian Soul|KOI|",
       "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
@@ -184,22 +199,10 @@
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
-      "tournoi": "dès le 3 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: North America - Cup #4",
-      "tournoi": "dès le 3 décembre"
     }
   ],
-  "maj": "2026-12-02",
-  "collecte": "2026-12-02",
+  "maj": "2026-12-03",
+  "collecte": "2026-12-03",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -208,7 +211,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "22:49",
+  "maj_heure": "12:48",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

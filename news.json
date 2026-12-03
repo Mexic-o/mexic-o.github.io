@@ -1,9 +1,22 @@
 {
-  "maj": "2026-12-02",
-  "maj_heure": "22:49",
+  "maj": "2026-12-03",
+  "maj_heure": "12:48",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-03",
+      "titre": "Tatu passe sur le banc chez paiN",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "fr3nd passe sur le banc chez Wildcard",
+      "resume": "",
+      "categorie": "fr"
+    },
     {
       "date": "2026-12-02",
       "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
@@ -100,20 +113,6 @@
       "resume": "Côté scène féminine, OzemPEEK remporte Women's CyberClash, face à idk en finale.",
       "categorie": "resultats",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-29",
-      "titre": "myltsi rejoint HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-28",
-      "titre": "Luminosity remporte Stake Ranked Episode 6",
-      "resume": "Stake Ranked Episode 6, c'est terminé à Barcelona : Luminosity s'impose en finale contre Sangal.",
-      "categorie": "resultats",
-      "tier": "Tier 1"
     }
   ],
   "matchs": [
@@ -134,18 +133,6 @@
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
-      "tournoi": "dès le 3 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: North America - Cup #4",
-      "tournoi": "dès le 3 décembre"
     }
   ]
 }
