@@ -25,6 +25,22 @@
       "tier": "Tier 2"
     },
     {
+      "date": "2026-12-04",
+      "cle": "tr|tAk|BRUTE|libre|",
+      "titre": "tAk quitte BRUTE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-04",
+      "cle": "tr|lollipop21k|mellren|libre|",
+      "titre": "lollipop21k quitte mellren",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-03",
       "cle": "tr|Tatu|paiN|paiN|banc",
       "titre": "Tatu passe sur le banc chez paiN",
@@ -201,7 +217,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "02:20",
+  "maj_heure": "19:10",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
