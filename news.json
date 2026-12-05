@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-04",
-  "maj_heure": "23:09",
+  "maj": "2026-12-05",
+  "maj_heure": "09:07",
   "semaine": "",
   "video": "",
   "articles": [
@@ -130,6 +130,18 @@
       "jour": "2026-12-14",
       "equipes": "ESL Challenger League Season 52: Europe",
       "tournoi": "dès le 14 décembre"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "DraculaN Season 8",
+      "tournoi": "dès le 15 décembre · Bucarest"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "ESL Challenger League Season 52: Asia-Pacific",
+      "tournoi": "dès le 15 décembre · Asia-Pacific"
     }
   ]
 }
