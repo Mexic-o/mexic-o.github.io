@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-06",
-  "maj_heure": "08:55",
+  "maj_heure": "19:04",
   "semaine": "",
   "video": "",
   "articles": [
@@ -14,6 +14,13 @@
         "Anubis 13-10",
         "Cache 13-4"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
+      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-04",
@@ -94,13 +101,6 @@
     {
       "date": "2026-12-02",
       "titre": "SHiNE passe de G2 Ares à HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "3gl et ChildKing passent de Rare Atom à Avengers",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"

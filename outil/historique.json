@@ -13,6 +13,14 @@
       ]
     },
     {
+      "date": "2026-12-06",
+      "cle": "res|Digital Warriors Fall 2026|Honvéd Esport",
+      "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
+      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-04",
       "cle": "tr|gtw|RED Canids Academy|paiN|",
       "titre": "gtw passe de RED Canids Academy à paiN",
@@ -231,7 +239,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "08:55",
+  "maj_heure": "19:04",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
