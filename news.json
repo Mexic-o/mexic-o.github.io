@@ -1,13 +1,13 @@
 {
   "maj": "2026-12-06",
-  "maj_heure": "19:04",
+  "maj_heure": "23:03",
   "semaine": "",
   "video": "",
   "articles": [
     {
       "date": "2026-12-06",
       "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
-      "resume": "magic remporte l'édition 13 d'ESL Challenger League Season 52, face à IC Academy en finale. Victoire 2 à 0, avec Anubis et Cache pour magic.",
+      "resume": "Du côté de l'édition 13 d'ESL Challenger League Season 52, c'est magic qui l'emporte face à IC Academy. Victoire 2 à 0, avec Anubis et Cache pour magic.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -18,9 +18,21 @@
     {
       "date": "2026-12-06",
       "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
-      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
+      "resume": "Honvéd Esport gagne Digital Warriors Fall, contre Spirit.",
       "categorie": "resultats",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "BIG remporte Journey Winter 2026",
+      "resume": "BIG remporte Journey Winter à Stockholm, face à SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Anubis 8-13",
+        "Cache 13-9",
+        "Dust2 16-12"
+      ]
     },
     {
       "date": "2026-12-04",
@@ -94,13 +106,6 @@
     {
       "date": "2026-12-02",
       "titre": "ragga quitte Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "SHiNE passe de G2 Ares à HYPERSPIRIT",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
