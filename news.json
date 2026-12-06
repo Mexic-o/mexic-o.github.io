@@ -1,9 +1,20 @@
 {
-  "maj": "2026-12-05",
-  "maj_heure": "19:11",
+  "maj": "2026-12-06",
+  "maj_heure": "08:55",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-06",
+      "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
+      "resume": "magic remporte l'édition 13 d'ESL Challenger League Season 52, face à IC Academy en finale. Victoire 2 à 0, avec Anubis et Cache pour magic.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Anubis 13-10",
+        "Cache 13-4"
+      ]
+    },
     {
       "date": "2026-12-04",
       "titre": "gtw passe de RED Canids Academy à paiN",
@@ -93,17 +104,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-01",
-      "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
-      "resume": "Virtus.pro remporte l'édition 14 de NODWIN Clutch, face à Betclic Apogee en finale. Victoire 2 à 0, avec Cache et Mirage pour Virtus.pro.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Cache 13-10",
-        "Mirage 22-20"
-      ]
     }
   ],
   "matchs": [
@@ -115,33 +115,33 @@
     },
     {
       "groupe": "En cours",
-      "jour": "2026-11-30",
-      "equipes": "Journey Winter 2026",
-      "tournoi": "jusqu'au 5 décembre · Stockholm"
-    },
-    {
-      "groupe": "En cours",
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
+    },
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-01",
+      "equipes": "CCT Europe 2026 Series #16",
+      "tournoi": "jusqu'au 13 décembre"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-16",
+      "equipes": "eXTREMESLAND 2026",
+      "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-16",
+      "equipes": "Svenska Cupen 2026",
+      "tournoi": "dès le 16 décembre · Stockholm"
     },
     {
       "groupe": "À venir",
       "jour": "2026-12-14",
       "equipes": "ESL Challenger League Season 52: Europe",
       "tournoi": "dès le 14 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "DraculaN Season 8",
-      "tournoi": "dès le 15 décembre · Bucarest"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "ESL Challenger League Season 52: Asia-Pacific",
-      "tournoi": "dès le 15 décembre · Asia-Pacific"
     }
   ]
 }

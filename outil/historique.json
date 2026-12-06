@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "date": "2026-12-06",
+      "cle": "res|ESL Challenger League Season 52: Europe - Cup #13|magic",
+      "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
+      "resume": "magic remporte l'édition 13 d'ESL Challenger League Season 52, face à IC Academy en finale. Victoire 2 à 0, avec Anubis et Cache pour magic.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Anubis 13-10",
+        "Cache 13-4"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "cle": "tr|gtw|RED Canids Academy|paiN|",
       "titre": "gtw passe de RED Canids Academy à paiN",
@@ -163,14 +175,6 @@
       "resume": "Côté scène féminine, OzemPEEK remporte Women's CyberClash, face à idk en finale.",
       "categorie": "resultats",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-11-29",
-      "cle": "tr|myltsi||HYPERSPIRIT|",
-      "titre": "myltsi rejoint HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [
@@ -182,15 +186,27 @@
     },
     {
       "groupe": "En cours",
-      "jour": "2026-11-30",
-      "equipes": "Journey Winter 2026",
-      "tournoi": "jusqu'au 5 décembre · Stockholm"
-    },
-    {
-      "groupe": "En cours",
       "jour": "2026-11-25",
       "equipes": "CCT Europe 2026 Series #15",
       "tournoi": "jusqu'au 7 décembre"
+    },
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-01",
+      "equipes": "CCT Europe 2026 Series #16",
+      "tournoi": "jusqu'au 13 décembre"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-16",
+      "equipes": "eXTREMESLAND 2026",
+      "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-16",
+      "equipes": "Svenska Cupen 2026",
+      "tournoi": "dès le 16 décembre · Stockholm"
     },
     {
       "groupe": "À venir",
@@ -203,16 +219,10 @@
       "jour": "2026-12-15",
       "equipes": "DraculaN Season 8",
       "tournoi": "dès le 15 décembre · Bucarest"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "ESL Challenger League Season 52: Asia-Pacific",
-      "tournoi": "dès le 15 décembre · Asia-Pacific"
     }
   ],
-  "maj": "2026-12-05",
-  "collecte": "2026-12-05",
+  "maj": "2026-12-06",
+  "collecte": "2026-12-06",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -221,7 +231,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "19:11",
+  "maj_heure": "08:55",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
