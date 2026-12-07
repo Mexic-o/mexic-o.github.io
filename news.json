@@ -1,9 +1,28 @@
 {
-  "maj": "2026-12-06",
-  "maj_heure": "23:03",
+  "maj": "2026-12-07",
+  "maj_heure": "00:04",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-07",
+      "titre": "Classement Valve : MOUZ numéro 1",
+      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
+      "categorie": "resultats",
+      "tier": "Classement"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Foxy quitte HDC LAB",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-07",
+      "titre": "Tarkky quitte Leo Team",
+      "resume": "",
+      "categorie": "fr"
+    },
     {
       "date": "2026-12-06",
       "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
@@ -18,14 +37,14 @@
     {
       "date": "2026-12-06",
       "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
-      "resume": "Honvéd Esport gagne Digital Warriors Fall, contre Spirit.",
+      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
     {
       "date": "2026-12-06",
       "titre": "BIG remporte Journey Winter 2026",
-      "resume": "BIG remporte Journey Winter à Stockholm, face à SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
+      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -85,27 +104,6 @@
     {
       "date": "2026-12-02",
       "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "djL et repk3ys deviennent les coachs de KOI",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "hfah passe de BRUTE à HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "ragga quitte Aimclub",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
