@@ -1,9 +1,21 @@
 {
   "maj": "2026-12-08",
-  "maj_heure": "04:45",
+  "maj_heure": "12:07",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-08",
+      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
+      "resume": "Du côté de l'édition 15 de CCT Europe, c'est Nuclear TigeRES qui l'emporte face à UNiTY esports. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Ancient 8-13",
+        "Anubis 13-1",
+        "Dust2 13-11"
+      ]
+    },
     {
       "date": "2026-12-07",
       "titre": "Classement Valve : MOUZ numéro 1",
@@ -100,13 +112,6 @@
       "titre": "fr3nd passe sur le banc chez Wildcard",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-02",
-      "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": [

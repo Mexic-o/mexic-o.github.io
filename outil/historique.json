@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "date": "2026-12-08",
+      "cle": "res|CCT Europe 2026 Series #15|Nuclear TigeRES",
+      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
+      "resume": "Du côté de l'édition 15 de CCT Europe, c'est Nuclear TigeRES qui l'emporte face à UNiTY esports. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Ancient 8-13",
+        "Anubis 13-1",
+        "Dust2 13-11"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "cle": "vrs|Nouveau classement du 7 décembre",
       "titre": "Classement Valve : MOUZ numéro 1",
@@ -213,7 +226,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "04:45",
+  "maj_heure": "12:07",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
