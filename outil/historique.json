@@ -157,34 +157,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-01",
-      "cle": "res|NODWIN Clutch Series #14|Virtus.pro",
-      "titre": "Virtus.pro remporte NODWIN Clutch Series #14",
-      "resume": "Virtus.pro remporte l'édition 14 de NODWIN Clutch, face à Betclic Apogee en finale. Victoire 2 à 0, avec Cache et Mirage pour Virtus.pro.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Cache 13-10",
-        "Mirage 22-20"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
-      "titre": "Mise à jour CS2 du 23 novembre",
-      "resume": "Côté jeu, mise à jour de CS2 le 23 novembre, avec des retouches sur Cobblestone.",
-      "categorie": "maj",
-      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
-    },
-    {
-      "date": "2026-12-01",
-      "cle": "tr|rendysky|ex-6666|HYPERSPIRIT|",
-      "titre": "rendysky passe d'ex-6666 à HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [
@@ -196,15 +168,15 @@
     },
     {
       "groupe": "En cours",
-      "jour": "2026-11-25",
-      "equipes": "CCT Europe 2026 Series #15",
-      "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "En cours",
       "jour": "2026-12-01",
       "equipes": "CCT Europe 2026 Series #16",
       "tournoi": "jusqu'au 13 décembre"
+    },
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-03",
+      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
+      "tournoi": "jusqu'au 10 décembre"
     },
     {
       "groupe": "À venir",
@@ -231,8 +203,8 @@
       "tournoi": "dès le 15 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-07",
-  "collecte": "2026-12-07",
+  "maj": "2026-12-08",
+  "collecte": "2026-12-08",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -241,7 +213,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "00:04",
+  "maj_heure": "04:45",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

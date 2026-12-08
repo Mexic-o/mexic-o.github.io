@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-07",
-  "maj_heure": "00:04",
+  "maj": "2026-12-08",
+  "maj_heure": "04:45",
   "semaine": "",
   "video": "",
   "articles": [
@@ -118,15 +118,15 @@
     },
     {
       "groupe": "En cours",
-      "jour": "2026-11-25",
-      "equipes": "CCT Europe 2026 Series #15",
-      "tournoi": "jusqu'au 7 décembre"
-    },
-    {
-      "groupe": "En cours",
       "jour": "2026-12-01",
       "equipes": "CCT Europe 2026 Series #16",
       "tournoi": "jusqu'au 13 décembre"
+    },
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-03",
+      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
+      "tournoi": "jusqu'au 10 décembre"
     },
     {
       "groupe": "À venir",
