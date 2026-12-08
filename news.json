@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-08",
-  "maj_heure": "12:07",
+  "maj_heure": "22:32",
   "semaine": "",
   "video": "",
   "articles": [
@@ -15,6 +15,13 @@
         "Anubis 13-1",
         "Dust2 13-11"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "mithR n'est plus le coach de JiJieHao",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-07",
@@ -106,12 +113,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-03",
-      "titre": "fr3nd passe sur le banc chez Wildcard",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": [

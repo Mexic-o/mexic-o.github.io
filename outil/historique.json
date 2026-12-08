@@ -14,6 +14,14 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "cle": "tr|mithR|JiJieHao||coach parti",
+      "titre": "mithR n'est plus le coach de JiJieHao",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-07",
       "cle": "vrs|Nouveau classement du 7 décembre",
       "titre": "Classement Valve : MOUZ numéro 1",
@@ -226,7 +234,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "12:07",
+  "maj_heure": "22:32",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
