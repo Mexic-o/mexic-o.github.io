@@ -1,9 +1,87 @@
 {
-  "maj": "2026-12-08",
-  "maj_heure": "22:44",
+  "maj": "2026-12-09",
+  "maj_heure": "01:57",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "10:00 · G2 Esports vs Ninjas in Pyjamas",
+        "13:00 · Natus Vincere vs FUT Esports"
+      ],
+      "qualifs": [
+        {
+          "nom": "FlyQuest",
+          "k": "ok"
+        },
+        {
+          "nom": "Ninjas in Pyjamas",
+          "k": "ok"
+        },
+        {
+          "nom": "Team Liquid",
+          "k": "ok"
+        },
+        {
+          "nom": "Eternal Fire",
+          "k": "ok"
+        },
+        {
+          "nom": "PVISION",
+          "k": "ok"
+        },
+        {
+          "nom": "Imperial Esports",
+          "k": "ok"
+        },
+        {
+          "nom": "Lynn Vision Gaming",
+          "k": "ok"
+        },
+        {
+          "nom": "100 Thieves",
+          "k": "ok"
+        },
+        {
+          "nom": "M80",
+          "k": "ko"
+        },
+        {
+          "nom": "Wildcard",
+          "k": "ko"
+        },
+        {
+          "nom": "HEROIC",
+          "k": "ko"
+        },
+        {
+          "nom": "9z Team",
+          "k": "ko"
+        },
+        {
+          "nom": "FaZe Clan",
+          "k": "ko"
+        },
+        {
+          "nom": "Chinggis Warriors",
+          "k": "ko"
+        },
+        {
+          "nom": "DENDELE CS",
+          "k": "ko"
+        },
+        {
+          "nom": "GOSH",
+          "k": "ko"
+        }
+      ],
+      "rang": 3
+    },
     {
       "date": "2026-12-08",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
@@ -103,13 +181,6 @@
     {
       "date": "2026-12-04",
       "titre": "lollipop21k quitte mellren",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-03",
-      "titre": "Tatu passe sur le banc chez paiN",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"

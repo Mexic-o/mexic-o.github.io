@@ -1,6 +1,85 @@
 {
   "articles": [
     {
+      "date": "2026-12-10",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "10:00 · G2 Esports vs Ninjas in Pyjamas",
+        "13:00 · Natus Vincere vs FUT Esports"
+      ],
+      "qualifs": [
+        {
+          "nom": "FlyQuest",
+          "k": "ok"
+        },
+        {
+          "nom": "Ninjas in Pyjamas",
+          "k": "ok"
+        },
+        {
+          "nom": "Team Liquid",
+          "k": "ok"
+        },
+        {
+          "nom": "Eternal Fire",
+          "k": "ok"
+        },
+        {
+          "nom": "PVISION",
+          "k": "ok"
+        },
+        {
+          "nom": "Imperial Esports",
+          "k": "ok"
+        },
+        {
+          "nom": "Lynn Vision Gaming",
+          "k": "ok"
+        },
+        {
+          "nom": "100 Thieves",
+          "k": "ok"
+        },
+        {
+          "nom": "M80",
+          "k": "ko"
+        },
+        {
+          "nom": "Wildcard",
+          "k": "ko"
+        },
+        {
+          "nom": "HEROIC",
+          "k": "ko"
+        },
+        {
+          "nom": "9z Team",
+          "k": "ko"
+        },
+        {
+          "nom": "FaZe Clan",
+          "k": "ko"
+        },
+        {
+          "nom": "Chinggis Warriors",
+          "k": "ko"
+        },
+        {
+          "nom": "DENDELE CS",
+          "k": "ko"
+        },
+        {
+          "nom": "GOSH",
+          "k": "ko"
+        }
+      ],
+      "rang": 3
+    },
+    {
       "date": "2026-12-08",
       "cle": "res|CCT Europe 2026 Series #15|Nuclear TigeRES",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
@@ -130,54 +209,6 @@
       "titre": "fr3nd passe sur le banc chez Wildcard",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|mopoz, dav1g +2|Iberian Soul|KOI|",
-      "titre": "mopoz, dav1g +2 passent d'Iberian Soul à KOI",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|djL et repk3ys|Iberian Soul|KOI|coach",
-      "titre": "djL et repk3ys deviennent les coachs de KOI",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|hfah|BRUTE|HYPERSPIRIT|",
-      "titre": "hfah passe de BRUTE à HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|ragga|Aimclub|libre|",
-      "titre": "ragga quitte Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|SHiNE|G2 Ares|HYPERSPIRIT|",
-      "titre": "SHiNE passe de G2 Ares à HYPERSPIRIT",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-02",
-      "cle": "tr|3gl et ChildKing|Rare Atom|Avengers|",
-      "titre": "3gl et ChildKing passent de Rare Atom à Avengers",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [
@@ -224,8 +255,8 @@
       "tournoi": "dès le 15 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-08",
-  "collecte": "2026-12-08",
+  "maj": "2026-12-09",
+  "collecte": "2026-12-09",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -233,8 +264,33 @@
   },
   "video": "",
   "erreurs": [],
-  "programmes": {},
-  "maj_heure": "22:44",
+  "programmes": {
+    "PGL Major Singapore 2026|2026-12-10": {
+      "nom": "PGL Major Singapore 2026",
+      "jour": "2026-12-10",
+      "matchs": {
+        "G2 Esports|Ninjas in Pyjamas": {
+          "ts": 1796893200,
+          "t1": "G2 Esports",
+          "t2": "Ninjas in Pyjamas",
+          "t1_court": "G2 Esports",
+          "t2_court": "Ninjas in Pyjamas",
+          "bo": "",
+          "phase": "playoffs"
+        },
+        "FUT Esports|Natus Vincere": {
+          "ts": 1796904000,
+          "t1": "Natus Vincere",
+          "t2": "FUT Esports",
+          "t1_court": "Natus Vincere",
+          "t2_court": "FUT Esports",
+          "bo": "",
+          "phase": "playoffs"
+        }
+      }
+    }
+  },
+  "maj_heure": "01:57",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -440,6 +496,8 @@
     "r|Luminosity Gaming|Sangal Esports|1795110300",
     "a|BIG|Luminosity Gaming|2026-11-20",
     "r|BIG|Luminosity Gaming|1795179600",
-    "r|Luminosity Gaming|Sangal Esports|1795192200"
+    "r|Luminosity Gaming|Sangal Esports|1795192200",
+    "a|G2 Esports|Ninjas in Pyjamas|2026-12-10",
+    "a|FUT Esports|Natus Vincere|2026-12-10"
   ]
 }
