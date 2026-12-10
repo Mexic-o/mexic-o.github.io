@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-10",
-  "maj_heure": "06:08",
+  "maj_heure": "15:42",
   "semaine": "",
   "video": "",
   "articles": [
@@ -85,12 +85,12 @@
     {
       "date": "2026-12-10",
       "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Ninjas in Pyjamas",
-        "13:00 · Natus Vincere vs FUT Esports"
+        "G2 Esports 2-0 Ninjas in Pyjamas",
+        "Natus Vincere 2-0 FUT Esports"
       ],
       "rang": 3
     },
@@ -114,6 +114,12 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "fr3nd passe sur le banc chez Wildcard",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-08",
@@ -182,13 +188,6 @@
         "Cache 13-9",
         "Dust2 16-12"
       ]
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "gtw passe de RED Canids Academy à paiN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": [

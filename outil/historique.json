@@ -83,12 +83,12 @@
       "date": "2026-12-10",
       "cle": "prog|PGL Major Singapore 2026|2026-12-10",
       "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Ninjas in Pyjamas",
-        "13:00 · Natus Vincere vs FUT Esports"
+        "G2 Esports 2-0 Ninjas in Pyjamas",
+        "Natus Vincere 2-0 FUT Esports"
       ],
       "rang": 3
     },
@@ -115,6 +115,13 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "tr|fr3nd|Wildcard|PURE|banc",
+      "titre": "fr3nd passe sur le banc chez Wildcard",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-08",
@@ -285,15 +292,7 @@
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-10": {
       "nom": "PGL Major Singapore 2026",
@@ -306,7 +305,9 @@
           "t1_court": "G2 Esports",
           "t2_court": "Ninjas in Pyjamas",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 2,
+          "s2": 0
         },
         "FUT Esports|Natus Vincere": {
           "ts": 1796904000,
@@ -315,7 +316,9 @@
           "t1_court": "Natus Vincere",
           "t2_court": "FUT Esports",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 2,
+          "s2": 0
         }
       }
     },
@@ -344,7 +347,7 @@
       }
     }
   },
-  "maj_heure": "06:08",
+  "maj_heure": "15:42",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -554,6 +557,8 @@
     "a|G2 Esports|Ninjas in Pyjamas|2026-12-10",
     "a|FUT Esports|Natus Vincere|2026-12-10",
     "a|FURIA|Team Spirit|2026-12-11",
-    "a|1w Team|Team Vitality|2026-12-11"
+    "a|1w Team|Team Vitality|2026-12-11",
+    "r|G2 Esports|Ninjas in Pyjamas|1796893200",
+    "r|FUT Esports|Natus Vincere|1796904000"
   ]
 }
