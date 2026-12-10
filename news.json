@@ -1,18 +1,18 @@
 {
-  "maj": "2026-12-09",
-  "maj_heure": "12:43",
+  "maj": "2026-12-10",
+  "maj_heure": "01:17",
   "semaine": "",
   "video": "",
   "articles": [
     {
-      "date": "2026-12-10",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "date": "2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
       "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Ninjas in Pyjamas",
-        "13:00 · Natus Vincere vs FUT Esports"
+        "10:00 · 1w Team vs Team Vitality",
+        "13:00 · FURIA vs Team Spirit"
       ],
       "qualifs": [
         {
@@ -81,6 +81,39 @@
         }
       ],
       "rang": 3
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "10:00 · G2 Esports vs Ninjas in Pyjamas",
+        "13:00 · Natus Vincere vs FUT Esports"
+      ],
+      "rang": 3
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "avid, twist +3 passent sur le banc chez Alliance",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "daps n'est plus le coach de NRG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-08",
@@ -153,34 +186,6 @@
     {
       "date": "2026-12-04",
       "titre": "gtw passe de RED Canids Academy à paiN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "PokemoN, laxiee +3 quittent Alter Ego",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "bali n'est plus le coach d'Alter Ego",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "tAk quitte BRUTE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "lollipop21k quitte mellren",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"

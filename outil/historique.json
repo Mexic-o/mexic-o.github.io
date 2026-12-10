@@ -1,15 +1,15 @@
 {
   "articles": [
     {
-      "date": "2026-12-10",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "date": "2026-12-11",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
       "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Ninjas in Pyjamas",
-        "13:00 · Natus Vincere vs FUT Esports"
+        "10:00 · 1w Team vs Team Vitality",
+        "13:00 · FURIA vs Team Spirit"
       ],
       "qualifs": [
         {
@@ -78,6 +78,43 @@
         }
       ],
       "rang": 3
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "10:00 · G2 Esports vs Ninjas in Pyjamas",
+        "13:00 · Natus Vincere vs FUT Esports"
+      ],
+      "rang": 3
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "tr|kyousuke et karrigan|Falcons|Falcons|banc",
+      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "tr|avid, twist +3|Alliance|Alliance|banc",
+      "titre": "avid, twist +3 passent sur le banc chez Alliance",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "tr|daps|NRG||coach parti",
+      "titre": "daps n'est plus le coach de NRG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-08",
@@ -194,21 +231,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-03",
-      "cle": "tr|Tatu|paiN|paiN|banc",
-      "titre": "Tatu passe sur le banc chez paiN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-03",
-      "cle": "tr|fr3nd|Wildcard|PURE|banc",
-      "titre": "fr3nd passe sur le banc chez Wildcard",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [
@@ -255,23 +277,15 @@
       "tournoi": "dès le 15 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-09",
-  "collecte": "2026-12-09",
+  "maj": "2026-12-10",
+  "collecte": "2026-12-10",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-10": {
       "nom": "PGL Major Singapore 2026",
@@ -296,9 +310,33 @@
           "phase": "playoffs"
         }
       }
+    },
+    "PGL Major Singapore 2026|2026-12-11": {
+      "nom": "PGL Major Singapore 2026",
+      "jour": "2026-12-11",
+      "matchs": {
+        "FURIA|Team Spirit": {
+          "ts": 1796990400,
+          "t1": "FURIA",
+          "t2": "Team Spirit",
+          "t1_court": "FURIA",
+          "t2_court": "Team Spirit",
+          "bo": "",
+          "phase": "playoffs"
+        },
+        "1w Team|Team Vitality": {
+          "ts": 1796979600,
+          "t1": "1w Team",
+          "t2": "Team Vitality",
+          "t1_court": "1w Team",
+          "t2_court": "Team Vitality",
+          "bo": "",
+          "phase": "playoffs"
+        }
+      }
     }
   },
-  "maj_heure": "12:43",
+  "maj_heure": "01:17",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -506,6 +544,8 @@
     "r|BIG|Luminosity Gaming|1795179600",
     "r|Luminosity Gaming|Sangal Esports|1795192200",
     "a|G2 Esports|Ninjas in Pyjamas|2026-12-10",
-    "a|FUT Esports|Natus Vincere|2026-12-10"
+    "a|FUT Esports|Natus Vincere|2026-12-10",
+    "a|FURIA|Team Spirit|2026-12-11",
+    "a|1w Team|Team Vitality|2026-12-11"
   ]
 }
