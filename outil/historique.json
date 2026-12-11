@@ -1,15 +1,14 @@
 {
   "articles": [
     {
-      "date": "2026-12-11",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-11",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "date": "2026-12-12",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "0 match joué, 1 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · 1w Team vs Team Vitality",
-        "13:00 · FURIA vs Team Spirit"
+        "10:00 · G2 Esports vs Natus Vincere"
       ],
       "qualifs": [
         {
@@ -80,17 +79,33 @@
       "rang": 3
     },
     {
-      "date": "2026-12-10",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "date": "2026-12-11",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "G2 Esports 2-0 Ninjas in Pyjamas",
-        "Natus Vincere 2-0 FUT Esports"
+        "10:00 · 1w Team vs Team Vitality",
+        "13:00 · FURIA vs Team Spirit"
       ],
       "rang": 3
+    },
+    {
+      "date": "2026-12-11",
+      "cle": "tr|uli|HAVU|libre|",
+      "titre": "uli quitte HAVU",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-11",
+      "cle": "tr|tAk|BRUTE|libre|",
+      "titre": "tAk quitte BRUTE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-10",
@@ -122,6 +137,19 @@
       "titre": "fr3nd passe sur le banc chez Wildcard",
       "resume": "",
       "categorie": "fr"
+    },
+    {
+      "date": "2026-12-10",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 2-0 Ninjas in Pyjamas",
+        "Natus Vincere 2-0 FUT Esports"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-08",
@@ -214,16 +242,16 @@
       "tournoi": "jusqu'au 13 décembre"
     },
     {
-      "groupe": "En cours",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
-      "tournoi": "jusqu'au 10 décembre"
-    },
-    {
       "groupe": "À venir",
       "jour": "2026-12-16",
       "equipes": "eXTREMESLAND 2026",
       "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "DraculaN Season 8",
+      "tournoi": "dès le 15 décembre · Bucarest"
     },
     {
       "groupe": "À venir",
@@ -236,12 +264,6 @@
       "jour": "2026-12-14",
       "equipes": "ESL Challenger League Season 52: Europe",
       "tournoi": "dès le 14 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "DraculaN Season 8",
-      "tournoi": "dès le 15 décembre · Bucarest"
     }
   ],
   "maj": "2026-12-11",
@@ -252,15 +274,7 @@
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-10": {
       "nom": "PGL Major Singapore 2026",
@@ -313,9 +327,24 @@
           "phase": "playoffs"
         }
       }
+    },
+    "PGL Major Singapore 2026|2026-12-12": {
+      "nom": "PGL Major Singapore 2026",
+      "jour": "2026-12-12",
+      "matchs": {
+        "G2 Esports|Natus Vincere": {
+          "ts": 1797066000,
+          "t1": "G2 Esports",
+          "t2": "Natus Vincere",
+          "t1_court": "G2 Esports",
+          "t2_court": "Natus Vincere",
+          "bo": "",
+          "phase": "playoffs"
+        }
+      }
     }
   },
-  "maj_heure": "03:44",
+  "maj_heure": "08:17",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -527,6 +556,7 @@
     "a|FURIA|Team Spirit|2026-12-11",
     "a|1w Team|Team Vitality|2026-12-11",
     "r|G2 Esports|Ninjas in Pyjamas|1796893200",
-    "r|FUT Esports|Natus Vincere|1796904000"
+    "r|FUT Esports|Natus Vincere|1796904000",
+    "a|G2 Esports|Natus Vincere|2026-12-12"
   ]
 }

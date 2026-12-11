@@ -1,18 +1,17 @@
 {
   "maj": "2026-12-11",
-  "maj_heure": "03:44",
+  "maj_heure": "08:17",
   "semaine": "",
   "video": "",
   "articles": [
     {
-      "date": "2026-12-11",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "date": "2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "0 match joué, 1 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · 1w Team vs Team Vitality",
-        "13:00 · FURIA vs Team Spirit"
+        "10:00 · G2 Esports vs Natus Vincere"
       ],
       "qualifs": [
         {
@@ -83,16 +82,30 @@
       "rang": 3
     },
     {
-      "date": "2026-12-10",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "date": "2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "G2 Esports 2-0 Ninjas in Pyjamas",
-        "Natus Vincere 2-0 FUT Esports"
+        "10:00 · 1w Team vs Team Vitality",
+        "13:00 · FURIA vs Team Spirit"
       ],
       "rang": 3
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "uli quitte HAVU",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "tAk quitte BRUTE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-10",
@@ -120,6 +133,18 @@
       "titre": "fr3nd passe sur le banc chez Wildcard",
       "resume": "",
       "categorie": "fr"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 2-0 Ninjas in Pyjamas",
+        "Natus Vincere 2-0 FUT Esports"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-08",
@@ -158,36 +183,6 @@
       "titre": "Tarkky quitte Leo Team",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-06",
-      "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
-      "resume": "Du côté de l'édition 13 d'ESL Challenger League Season 52, c'est magic qui l'emporte face à IC Academy. Victoire 2 à 0, avec Anubis et Cache pour magic.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 13-10",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
-      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-06",
-      "titre": "BIG remporte Journey Winter 2026",
-      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 8-13",
-        "Cache 13-9",
-        "Dust2 16-12"
-      ]
     }
   ],
   "matchs": [
@@ -204,16 +199,16 @@
       "tournoi": "jusqu'au 13 décembre"
     },
     {
-      "groupe": "En cours",
-      "jour": "2026-12-03",
-      "equipes": "ESL Challenger League Season 52: South America - Cup #4",
-      "tournoi": "jusqu'au 10 décembre"
-    },
-    {
       "groupe": "À venir",
       "jour": "2026-12-16",
       "equipes": "eXTREMESLAND 2026",
       "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "DraculaN Season 8",
+      "tournoi": "dès le 15 décembre · Bucarest"
     },
     {
       "groupe": "À venir",
