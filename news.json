@@ -1,17 +1,18 @@
 {
   "maj": "2026-12-12",
-  "maj_heure": "03:35",
+  "maj_heure": "08:13",
   "semaine": "",
   "video": "",
   "articles": [
     {
       "date": "2026-12-12",
       "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "0 match joué, 1 à venir. Heures de Paris.",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Natus Vincere"
+        "10:00 · G2 Esports vs Natus Vincere",
+        "13:00 · FURIA vs 1w Team"
       ],
       "qualifs": [
         {
@@ -82,16 +83,16 @@
       "rang": 3
     },
     {
-      "date": "2026-12-11",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "date": "2026-12-12",
+      "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
+      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
       "categorie": "resultats",
-      "tier": "Programme",
+      "tier": "Tier 2",
       "cartes": [
-        "10:00 · 1w Team vs Team Vitality",
-        "13:00 · FURIA vs Team Spirit"
-      ],
-      "rang": 3
+        "Nuke 13-6",
+        "Ancient 3-13",
+        "Dust2 19-15"
+      ]
     },
     {
       "date": "2026-12-11",
@@ -106,6 +107,18 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
+      "resume": "1w Team bat Team Vitality 2-0. 2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "1w Team 2-0 Team Vitality",
+        "FURIA 2-1 Team Spirit"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-10",
@@ -175,12 +188,6 @@
     {
       "date": "2026-12-07",
       "titre": "Foxy quitte HDC LAB",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-07",
-      "titre": "Tarkky quitte Leo Team",
       "resume": "",
       "categorie": "fr"
     }

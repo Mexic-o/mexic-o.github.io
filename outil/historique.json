@@ -4,11 +4,12 @@
       "date": "2026-12-12",
       "cle": "prog|PGL Major Singapore 2026|2026-12-12",
       "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "0 match joué, 1 à venir. Heures de Paris.",
+      "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Natus Vincere"
+        "10:00 · G2 Esports vs Natus Vincere",
+        "13:00 · FURIA vs 1w Team"
       ],
       "qualifs": [
         {
@@ -79,17 +80,17 @@
       "rang": 3
     },
     {
-      "date": "2026-12-11",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-11",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "date": "2026-12-12",
+      "cle": "res|ESL Challenger League Season 52: North America - Cup #4|Voca",
+      "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
+      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
       "categorie": "resultats",
-      "tier": "Programme",
+      "tier": "Tier 2",
       "cartes": [
-        "10:00 · 1w Team vs Team Vitality",
-        "13:00 · FURIA vs Team Spirit"
-      ],
-      "rang": 3
+        "Nuke 13-6",
+        "Ancient 3-13",
+        "Dust2 19-15"
+      ]
     },
     {
       "date": "2026-12-11",
@@ -106,6 +107,19 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-11",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-11",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
+      "resume": "1w Team bat Team Vitality 2-0. 2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "1w Team 2-0 Team Vitality",
+        "FURIA 2-1 Team Spirit"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-10",
@@ -274,15 +288,7 @@
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-10": {
       "nom": "PGL Major Singapore 2026",
@@ -323,7 +329,9 @@
           "t1_court": "FURIA",
           "t2_court": "Team Spirit",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 2,
+          "s2": 1
         },
         "1w Team|Team Vitality": {
           "ts": 1796979600,
@@ -332,7 +340,9 @@
           "t1_court": "1w Team",
           "t2_court": "Team Vitality",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 2,
+          "s2": 0
         }
       }
     },
@@ -348,11 +358,20 @@
           "t2_court": "Natus Vincere",
           "bo": "",
           "phase": "playoffs"
+        },
+        "1w Team|FURIA": {
+          "ts": 1797076800,
+          "t1": "FURIA",
+          "t2": "1w Team",
+          "t1_court": "FURIA",
+          "t2_court": "1w Team",
+          "bo": "",
+          "phase": "playoffs"
         }
       }
     }
   },
-  "maj_heure": "03:35",
+  "maj_heure": "08:13",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -565,6 +584,7 @@
     "a|1w Team|Team Vitality|2026-12-11",
     "r|G2 Esports|Ninjas in Pyjamas|1796893200",
     "r|FUT Esports|Natus Vincere|1796904000",
-    "a|G2 Esports|Natus Vincere|2026-12-12"
+    "a|G2 Esports|Natus Vincere|2026-12-12",
+    "a|1w Team|FURIA|2026-12-12"
   ]
 }
