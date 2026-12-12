@@ -1,18 +1,18 @@
 {
   "maj": "2026-12-12",
-  "maj_heure": "08:13",
+  "maj_heure": "16:02",
   "semaine": "",
   "video": "",
   "articles": [
     {
-      "date": "2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "date": "2026-12-13",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
       "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Natus Vincere",
-        "13:00 · FURIA vs 1w Team"
+        "07:30 · 1w Team vs G2 Esports",
+        "11:00 · FURIA vs Natus Vincere"
       ],
       "qualifs": [
         {
@@ -79,6 +79,18 @@
           "nom": "GOSH",
           "k": "ko"
         }
+      ],
+      "rang": 3
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 0-2 Natus Vincere",
+        "FURIA 2-0 1w Team"
       ],
       "rang": 3
     },
@@ -184,12 +196,6 @@
       "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
       "categorie": "resultats",
       "tier": "Classement"
-    },
-    {
-      "date": "2026-12-07",
-      "titre": "Foxy quitte HDC LAB",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": [

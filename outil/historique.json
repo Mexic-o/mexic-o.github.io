@@ -1,15 +1,15 @@
 {
   "articles": [
     {
-      "date": "2026-12-12",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "date": "2026-12-13",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-13",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
       "resume": "0 match joué, 2 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "10:00 · G2 Esports vs Natus Vincere",
-        "13:00 · FURIA vs 1w Team"
+        "07:30 · 1w Team vs G2 Esports",
+        "11:00 · FURIA vs Natus Vincere"
       ],
       "qualifs": [
         {
@@ -76,6 +76,19 @@
           "nom": "GOSH",
           "k": "ko"
         }
+      ],
+      "rang": 3
+    },
+    {
+      "date": "2026-12-12",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 0-2 Natus Vincere",
+        "FURIA 2-0 1w Team"
       ],
       "rang": 3
     },
@@ -357,7 +370,9 @@
           "t1_court": "G2 Esports",
           "t2_court": "Natus Vincere",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 0,
+          "s2": 2
         },
         "1w Team|FURIA": {
           "ts": 1797076800,
@@ -366,12 +381,38 @@
           "t1_court": "FURIA",
           "t2_court": "1w Team",
           "bo": "",
+          "phase": "playoffs",
+          "s1": 2,
+          "s2": 0
+        }
+      }
+    },
+    "PGL Major Singapore 2026|2026-12-13": {
+      "nom": "PGL Major Singapore 2026",
+      "jour": "2026-12-13",
+      "matchs": {
+        "FURIA|Natus Vincere": {
+          "ts": 1797156000,
+          "t1": "FURIA",
+          "t2": "Natus Vincere",
+          "t1_court": "FURIA",
+          "t2_court": "Natus Vincere",
+          "bo": "",
+          "phase": "playoffs"
+        },
+        "1w Team|G2 Esports": {
+          "ts": 1797143400,
+          "t1": "1w Team",
+          "t2": "G2 Esports",
+          "t1_court": "1w Team",
+          "t2_court": "G2 Esports",
+          "bo": "",
           "phase": "playoffs"
         }
       }
     }
   },
-  "maj_heure": "08:13",
+  "maj_heure": "16:02",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -585,6 +626,10 @@
     "r|G2 Esports|Ninjas in Pyjamas|1796893200",
     "r|FUT Esports|Natus Vincere|1796904000",
     "a|G2 Esports|Natus Vincere|2026-12-12",
-    "a|1w Team|FURIA|2026-12-12"
+    "a|1w Team|FURIA|2026-12-12",
+    "r|1w Team|FURIA|1797076800",
+    "r|G2 Esports|Natus Vincere|1797066000",
+    "a|FURIA|Natus Vincere|2026-12-13",
+    "a|1w Team|G2 Esports|2026-12-13"
   ]
 }
