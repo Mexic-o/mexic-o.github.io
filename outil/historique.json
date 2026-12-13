@@ -80,17 +80,20 @@
       "rang": 3
     },
     {
-      "date": "2026-12-12",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "G2 Esports 0-2 Natus Vincere",
-        "FURIA 2-0 1w Team"
-      ],
-      "rang": 3
+      "date": "2026-12-13",
+      "cle": "tr|mhN1|Aimclub|Aimclub|banc",
+      "titre": "mhN1 passe sur le banc chez Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-13",
+      "cle": "tr|ADRON|Aimclub|libre|",
+      "titre": "ADRON quitte Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-12",
@@ -104,6 +107,19 @@
         "Ancient 3-13",
         "Dust2 19-15"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 0-2 Natus Vincere",
+        "FURIA 2-0 1w Team"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-11",
@@ -220,39 +236,6 @@
       "titre": "Tarkky quitte Leo Team",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-06",
-      "cle": "res|ESL Challenger League Season 52: Europe - Cup #13|magic",
-      "titre": "magic remporte ESL Challenger League Season 52: Europe - Cup #13",
-      "resume": "Du côté de l'édition 13 d'ESL Challenger League Season 52, c'est magic qui l'emporte face à IC Academy. Victoire 2 à 0, avec Anubis et Cache pour magic.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 13-10",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "cle": "res|Digital Warriors Fall 2026|Honvéd Esport",
-      "titre": "Honvéd Esport remporte Digital Warriors Fall 2026",
-      "resume": "Du côté de Digital Warriors Fall, c'est Honvéd Esport qui l'emporte face à Spirit.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-06",
-      "cle": "res|Journey Winter 2026|BIG",
-      "titre": "BIG remporte Journey Winter 2026",
-      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 8-13",
-        "Cache 13-9",
-        "Dust2 16-12"
-      ]
     }
   ],
   "agenda": [
@@ -293,8 +276,8 @@
       "tournoi": "dès le 14 décembre"
     }
   ],
-  "maj": "2026-12-12",
-  "collecte": "2026-12-12",
+  "maj": "2026-12-13",
+  "collecte": "2026-12-13",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -412,7 +395,7 @@
       }
     }
   },
-  "maj_heure": "16:02",
+  "maj_heure": "02:21",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

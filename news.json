@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-12",
-  "maj_heure": "16:02",
+  "maj": "2026-12-13",
+  "maj_heure": "02:21",
   "semaine": "",
   "video": "",
   "articles": [
@@ -83,16 +83,18 @@
       "rang": 3
     },
     {
-      "date": "2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "G2 Esports 0-2 Natus Vincere",
-        "FURIA 2-0 1w Team"
-      ],
-      "rang": 3
+      "date": "2026-12-13",
+      "titre": "mhN1 passe sur le banc chez Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "ADRON quitte Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
     },
     {
       "date": "2026-12-12",
@@ -105,6 +107,18 @@
         "Ancient 3-13",
         "Dust2 19-15"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
+      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "G2 Esports 0-2 Natus Vincere",
+        "FURIA 2-0 1w Team"
+      ],
+      "rang": 0
     },
     {
       "date": "2026-12-11",
@@ -182,20 +196,6 @@
         "Anubis 13-1",
         "Dust2 13-11"
       ]
-    },
-    {
-      "date": "2026-12-08",
-      "titre": "mithR n'est plus le coach de JiJieHao",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-07",
-      "titre": "Classement Valve : MOUZ numéro 1",
-      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
-      "categorie": "resultats",
-      "tier": "Classement"
     }
   ],
   "matchs": [
