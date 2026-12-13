@@ -81,6 +81,32 @@
     },
     {
       "date": "2026-12-13",
+      "cle": "res|Journey Winter 2026|BIG",
+      "titre": "BIG remporte Journey Winter 2026",
+      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Anubis 8-13",
+        "Cache 13-9",
+        "Dust2 16-12"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "cle": "res|ESL Challenger League Season 52: South America - Cup #4|DENDELE CS",
+      "titre": "DENDELE CS remporte ESL Challenger League Season 52: South America - Cup #4",
+      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est DENDELE CS qui l'emporte face à ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Nuke 11-13",
+        "Inferno 13-9",
+        "Mirage 22-20"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "cle": "tr|mhN1|Aimclub|Aimclub|banc",
       "titre": "mhN1 passe sur le banc chez Aimclub",
       "resume": "",
@@ -271,9 +297,9 @@
     },
     {
       "groupe": "À venir",
-      "jour": "2026-12-14",
-      "equipes": "ESL Challenger League Season 52: Europe",
-      "tournoi": "dès le 14 décembre"
+      "jour": "2026-12-16",
+      "equipes": "Roman Imperium Cup X",
+      "tournoi": "dès le 16 décembre · Vila Nova de Gaia"
     }
   ],
   "maj": "2026-12-13",
@@ -395,7 +421,7 @@
       }
     }
   },
-  "maj_heure": "02:21",
+  "maj_heure": "06:46",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
