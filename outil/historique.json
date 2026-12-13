@@ -4,11 +4,11 @@
       "date": "2026-12-13",
       "cle": "prog|PGL Major Singapore 2026|2026-12-13",
       "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
-      "resume": "0 match joué, 2 à venir. Heures de Paris.",
+      "resume": "1 match joué, 1 à venir. Heures de Paris.",
       "categorie": "resultats",
       "tier": "Programme",
       "cartes": [
-        "07:30 · 1w Team vs G2 Esports",
+        "1w Team 1-2 G2 Esports",
         "11:00 · FURIA vs Natus Vincere"
       ],
       "qualifs": [
@@ -416,12 +416,14 @@
           "t1_court": "1w Team",
           "t2_court": "G2 Esports",
           "bo": "",
-          "phase": "playoffs"
+          "phase": "playoffs",
+          "s1": 1,
+          "s2": 2
         }
       }
     }
   },
-  "maj_heure": "06:46",
+  "maj_heure": "14:42",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
@@ -639,6 +641,7 @@
     "r|1w Team|FURIA|1797076800",
     "r|G2 Esports|Natus Vincere|1797066000",
     "a|FURIA|Natus Vincere|2026-12-13",
-    "a|1w Team|G2 Esports|2026-12-13"
+    "a|1w Team|G2 Esports|2026-12-13",
+    "r|1w Team|G2 Esports|1797143400"
   ]
 }
