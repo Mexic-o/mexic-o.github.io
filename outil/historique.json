@@ -1,83 +1,41 @@
 {
   "articles": [
     {
-      "date": "2026-12-13",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-13",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
-      "resume": "1 match joué, 1 à venir. Heures de Paris.",
+      "date": "2026-12-14",
+      "cle": "res|PGL Major Singapore 2026|FURIA",
+      "titre": "FURIA remporte PGL Major Singapore 2026",
+      "resume": "FURIA remporte PGL Major Singapore à Kallang, face à Natus Vincere en finale. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
       "categorie": "resultats",
-      "tier": "Programme",
+      "tier": "Tier 1",
       "cartes": [
-        "1w Team 1-2 G2 Esports",
-        "11:00 · FURIA vs Natus Vincere"
-      ],
-      "qualifs": [
-        {
-          "nom": "FlyQuest",
-          "k": "ok"
-        },
-        {
-          "nom": "Ninjas in Pyjamas",
-          "k": "ok"
-        },
-        {
-          "nom": "Team Liquid",
-          "k": "ok"
-        },
-        {
-          "nom": "Eternal Fire",
-          "k": "ok"
-        },
-        {
-          "nom": "PVISION",
-          "k": "ok"
-        },
-        {
-          "nom": "Imperial Esports",
-          "k": "ok"
-        },
-        {
-          "nom": "Lynn Vision Gaming",
-          "k": "ok"
-        },
-        {
-          "nom": "100 Thieves",
-          "k": "ok"
-        },
-        {
-          "nom": "M80",
-          "k": "ko"
-        },
-        {
-          "nom": "Wildcard",
-          "k": "ko"
-        },
-        {
-          "nom": "HEROIC",
-          "k": "ko"
-        },
-        {
-          "nom": "9z Team",
-          "k": "ko"
-        },
-        {
-          "nom": "FaZe Clan",
-          "k": "ko"
-        },
-        {
-          "nom": "Chinggis Warriors",
-          "k": "ko"
-        },
-        {
-          "nom": "DENDELE CS",
-          "k": "ko"
-        },
-        {
-          "nom": "GOSH",
-          "k": "ko"
-        }
-      ],
-      "rang": 3
+        "Dust2 13-5",
+        "Ancient 13-7",
+        "Inferno 8-13",
+        "Cache 13-4"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "cle": "tr|raalz|9INE|libre|",
+      "titre": "raalz quitte 9INE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-14",
+      "cle": "tr|ERSIN||Aimclub|",
+      "titre": "ERSIN rejoint Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-14",
+      "cle": "tr|Joker|MASQ|MASQ|banc",
+      "titre": "Joker passe sur le banc chez MASQ",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-13",
@@ -122,10 +80,23 @@
       "tier": "Tier 2"
     },
     {
+      "date": "2026-12-13",
+      "cle": "prog|PGL Major Singapore 2026|2026-12-13",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
+      "resume": "1 match joué, 1 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "1w Team 1-2 G2 Esports",
+        "11:00 · FURIA vs Natus Vincere"
+      ],
+      "rang": 0
+    },
+    {
       "date": "2026-12-12",
       "cle": "res|ESL Challenger League Season 52: North America - Cup #4|Voca",
       "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
-      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
+      "resume": "Voca gagne l'édition 4 d'ESL Challenger League Season 52, contre Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -224,7 +195,7 @@
       "date": "2026-12-08",
       "cle": "res|CCT Europe 2026 Series #15|Nuclear TigeRES",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
-      "resume": "Du côté de l'édition 15 de CCT Europe, c'est Nuclear TigeRES qui l'emporte face à UNiTY esports. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
+      "resume": "Nuclear TigeRES remporte l'édition 15 de CCT Europe, face à UNiTY esports en finale. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -240,48 +211,26 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-07",
-      "cle": "vrs|Nouveau classement du 7 décembre",
-      "titre": "Classement Valve : MOUZ numéro 1",
-      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
-      "categorie": "resultats",
-      "tier": "Classement"
-    },
-    {
-      "date": "2026-12-07",
-      "cle": "tr|Foxy|HDC LAB|libre|",
-      "titre": "Foxy quitte HDC LAB",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-07",
-      "cle": "tr|Tarkky|Leo Team|libre|",
-      "titre": "Tarkky quitte Leo Team",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [
     {
       "groupe": "En cours",
-      "jour": "2026-11-24",
-      "equipes": "PGL Major Singapore 2026",
-      "tournoi": "jusqu'au 13 décembre · Kallang"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-01",
-      "equipes": "CCT Europe 2026 Series #16",
-      "tournoi": "jusqu'au 13 décembre"
+      "jour": "2026-12-14",
+      "equipes": "ESL Challenger League Season 52: Europe",
+      "tournoi": "jusqu'au 18 décembre"
     },
     {
       "groupe": "À venir",
       "jour": "2026-12-16",
       "equipes": "eXTREMESLAND 2026",
       "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "IESF World Esports Championship 2026",
+      "tournoi": "dès le 15 décembre · Banten"
     },
     {
       "groupe": "À venir",
@@ -294,16 +243,10 @@
       "jour": "2026-12-16",
       "equipes": "Svenska Cupen 2026",
       "tournoi": "dès le 16 décembre · Stockholm"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-16",
-      "equipes": "Roman Imperium Cup X",
-      "tournoi": "dès le 16 décembre · Vila Nova de Gaia"
     }
   ],
-  "maj": "2026-12-13",
-  "collecte": "2026-12-13",
+  "maj": "2026-12-14",
+  "collecte": "2026-12-14",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -423,7 +366,7 @@
       }
     }
   },
-  "maj_heure": "14:42",
+  "maj_heure": "02:08",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

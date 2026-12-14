@@ -1,86 +1,41 @@
 {
-  "maj": "2026-12-13",
-  "maj_heure": "14:42",
+  "maj": "2026-12-14",
+  "maj_heure": "02:08",
   "semaine": "",
   "video": "",
   "articles": [
     {
-      "date": "2026-12-13",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
-      "resume": "1 match joué, 1 à venir. Heures de Paris.",
+      "date": "2026-12-14",
+      "titre": "FURIA remporte PGL Major Singapore 2026",
+      "resume": "FURIA remporte PGL Major Singapore à Kallang, face à Natus Vincere en finale. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
       "categorie": "resultats",
-      "tier": "Programme",
+      "tier": "Tier 1",
       "cartes": [
-        "1w Team 1-2 G2 Esports",
-        "11:00 · FURIA vs Natus Vincere"
-      ],
-      "qualifs": [
-        {
-          "nom": "FlyQuest",
-          "k": "ok"
-        },
-        {
-          "nom": "Ninjas in Pyjamas",
-          "k": "ok"
-        },
-        {
-          "nom": "Team Liquid",
-          "k": "ok"
-        },
-        {
-          "nom": "Eternal Fire",
-          "k": "ok"
-        },
-        {
-          "nom": "PVISION",
-          "k": "ok"
-        },
-        {
-          "nom": "Imperial Esports",
-          "k": "ok"
-        },
-        {
-          "nom": "Lynn Vision Gaming",
-          "k": "ok"
-        },
-        {
-          "nom": "100 Thieves",
-          "k": "ok"
-        },
-        {
-          "nom": "M80",
-          "k": "ko"
-        },
-        {
-          "nom": "Wildcard",
-          "k": "ko"
-        },
-        {
-          "nom": "HEROIC",
-          "k": "ko"
-        },
-        {
-          "nom": "9z Team",
-          "k": "ko"
-        },
-        {
-          "nom": "FaZe Clan",
-          "k": "ko"
-        },
-        {
-          "nom": "Chinggis Warriors",
-          "k": "ko"
-        },
-        {
-          "nom": "DENDELE CS",
-          "k": "ko"
-        },
-        {
-          "nom": "GOSH",
-          "k": "ko"
-        }
-      ],
-      "rang": 3
+        "Dust2 13-5",
+        "Ancient 13-7",
+        "Inferno 8-13",
+        "Cache 13-4"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "raalz quitte 9INE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "ERSIN rejoint Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "Joker passe sur le banc chez MASQ",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-13",
@@ -121,9 +76,21 @@
       "tier": "Tier 2"
     },
     {
+      "date": "2026-12-13",
+      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
+      "resume": "1 match joué, 1 à venir. Heures de Paris.",
+      "categorie": "resultats",
+      "tier": "Programme",
+      "cartes": [
+        "1w Team 1-2 G2 Esports",
+        "11:00 · FURIA vs Natus Vincere"
+      ],
+      "rang": 0
+    },
+    {
       "date": "2026-12-12",
       "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
-      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
+      "resume": "Voca gagne l'édition 4 d'ESL Challenger League Season 52, contre Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -169,53 +136,26 @@
         "FURIA 2-1 Team Spirit"
       ],
       "rang": 0
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "avid, twist +3 passent sur le banc chez Alliance",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "daps n'est plus le coach de NRG",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "fr3nd passe sur le banc chez Wildcard",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": [
     {
       "groupe": "En cours",
-      "jour": "2026-11-24",
-      "equipes": "PGL Major Singapore 2026",
-      "tournoi": "jusqu'au 13 décembre · Kallang"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-01",
-      "equipes": "CCT Europe 2026 Series #16",
-      "tournoi": "jusqu'au 13 décembre"
+      "jour": "2026-12-14",
+      "equipes": "ESL Challenger League Season 52: Europe",
+      "tournoi": "jusqu'au 18 décembre"
     },
     {
       "groupe": "À venir",
       "jour": "2026-12-16",
       "equipes": "eXTREMESLAND 2026",
       "tournoi": "dès le 16 décembre · Shanghai"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-15",
+      "equipes": "IESF World Esports Championship 2026",
+      "tournoi": "dès le 15 décembre · Banten"
     },
     {
       "groupe": "À venir",
@@ -228,12 +168,6 @@
       "jour": "2026-12-16",
       "equipes": "Svenska Cupen 2026",
       "tournoi": "dès le 16 décembre · Stockholm"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-16",
-      "equipes": "Roman Imperium Cup X",
-      "tournoi": "dès le 16 décembre · Vila Nova de Gaia"
     }
   ]
 }
