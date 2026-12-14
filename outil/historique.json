@@ -16,6 +16,14 @@
     },
     {
       "date": "2026-12-14",
+      "cle": "vrs|Nouveau classement du 7 décembre",
+      "titre": "Classement Valve : MOUZ numéro 1",
+      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
+      "categorie": "resultats",
+      "tier": "Classement"
+    },
+    {
+      "date": "2026-12-14",
       "cle": "tr|raalz|9INE|libre|",
       "titre": "raalz quitte 9INE",
       "resume": "",
@@ -34,6 +42,13 @@
       "date": "2026-12-14",
       "cle": "tr|Joker|MASQ|MASQ|banc",
       "titre": "Joker passe sur le banc chez MASQ",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-14",
+      "cle": "tr|Foxy|HDC LAB|libre|",
+      "titre": "Foxy quitte HDC LAB",
       "resume": "",
       "categorie": "fr"
     },
@@ -366,7 +381,7 @@
       }
     }
   },
-  "maj_heure": "02:08",
+  "maj_heure": "06:15",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

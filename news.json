@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-14",
-  "maj_heure": "02:08",
+  "maj_heure": "06:15",
   "semaine": "",
   "video": "",
   "articles": [
@@ -19,6 +19,13 @@
     },
     {
       "date": "2026-12-14",
+      "titre": "Classement Valve : MOUZ numéro 1",
+      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
+      "categorie": "resultats",
+      "tier": "Classement"
+    },
+    {
+      "date": "2026-12-14",
       "titre": "raalz quitte 9INE",
       "resume": "",
       "categorie": "mercato",
@@ -34,6 +41,12 @@
     {
       "date": "2026-12-14",
       "titre": "Joker passe sur le banc chez MASQ",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "Foxy quitte HDC LAB",
       "resume": "",
       "categorie": "fr"
     },
@@ -117,25 +130,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-11",
-      "titre": "tAk quitte BRUTE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-11",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 11 décembre",
-      "resume": "1w Team bat Team Vitality 2-0. 2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "1w Team 2-0 Team Vitality",
-        "FURIA 2-1 Team Spirit"
-      ],
-      "rang": 0
     }
   ],
   "matchs": [
