@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-15",
-  "maj_heure": "07:51",
+  "maj_heure": "12:37",
   "semaine": "",
   "video": "",
   "articles": [
@@ -14,6 +14,18 @@
         "Anubis 12-16",
         "Cache 13-10",
         "Ancient 13-10"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
+      "resume": "Nuclear TigeRES remporte l'édition 15 de CCT Europe, face à UNiTY esports en finale. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Ancient 8-13",
+        "Anubis 13-1",
+        "Dust2 13-11"
       ]
     },
     {
@@ -123,18 +135,6 @@
         "Ancient 3-13",
         "Dust2 19-15"
       ]
-    },
-    {
-      "date": "2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "G2 Esports 0-2 Natus Vincere",
-        "FURIA 2-0 1w Team"
-      ],
-      "rang": 0
     }
   ],
   "matchs": [
