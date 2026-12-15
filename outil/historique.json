@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "date": "2026-12-15",
+      "cle": "res|CCT Europe 2026 Series #16|Nuclear TigeRES",
+      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
+      "resume": "Du côté de l'édition 16 de CCT Europe, c'est Nuclear TigeRES qui l'emporte face à ENVY. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Anubis 12-16",
+        "Cache 13-10",
+        "Ancient 13-10"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "cle": "res|PGL Major Singapore 2026|FURIA",
       "titre": "FURIA remporte PGL Major Singapore 2026",
@@ -69,7 +82,7 @@
       "date": "2026-12-13",
       "cle": "res|ESL Challenger League Season 52: South America - Cup #4|DENDELE CS",
       "titre": "DENDELE CS remporte ESL Challenger League Season 52: South America - Cup #4",
-      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est DENDELE CS qui l'emporte face à ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
+      "resume": "DENDELE CS gagne l'édition 4 d'ESL Challenger League Season 52, contre ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -205,30 +218,21 @@
         "Natus Vincere 2-0 FUT Esports"
       ],
       "rang": 0
-    },
-    {
-      "date": "2026-12-08",
-      "cle": "res|CCT Europe 2026 Series #15|Nuclear TigeRES",
-      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
-      "resume": "Nuclear TigeRES remporte l'édition 15 de CCT Europe, face à UNiTY esports en finale. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 8-13",
-        "Anubis 13-1",
-        "Dust2 13-11"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "cle": "tr|mithR|JiJieHao||coach parti",
-      "titre": "mithR n'est plus le coach de JiJieHao",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-15",
+      "equipes": "IESF World Esports Championship 2026",
+      "tournoi": "jusqu'au 20 décembre · Banten"
+    },
+    {
+      "groupe": "En cours",
+      "jour": "2026-12-15",
+      "equipes": "DraculaN Season 8",
+      "tournoi": "jusqu'au 20 décembre · Bucarest"
+    },
     {
       "groupe": "En cours",
       "jour": "2026-12-14",
@@ -243,25 +247,25 @@
     },
     {
       "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "IESF World Esports Championship 2026",
-      "tournoi": "dès le 15 décembre · Banten"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-15",
-      "equipes": "DraculaN Season 8",
-      "tournoi": "dès le 15 décembre · Bucarest"
+      "jour": "2026-12-16",
+      "equipes": "Svenska Cupen 2026",
+      "tournoi": "dès le 16 décembre · Stockholm"
     },
     {
       "groupe": "À venir",
       "jour": "2026-12-16",
-      "equipes": "Svenska Cupen 2026",
-      "tournoi": "dès le 16 décembre · Stockholm"
+      "equipes": "ESL Challenger League Season 52: South America",
+      "tournoi": "dès le 16 décembre"
+    },
+    {
+      "groupe": "À venir",
+      "jour": "2026-12-16",
+      "equipes": "ESL Challenger League Season 52: North America",
+      "tournoi": "dès le 16 décembre"
     }
   ],
-  "maj": "2026-12-14",
-  "collecte": "2026-12-14",
+  "maj": "2026-12-15",
+  "collecte": "2026-12-15",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -381,7 +385,7 @@
       }
     }
   },
-  "maj_heure": "15:35",
+  "maj_heure": "07:51",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
