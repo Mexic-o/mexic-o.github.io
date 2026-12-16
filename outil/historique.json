@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2026-12-16",
+      "cle": "tr|kisserek|SINNERS|SINNERS|banc",
+      "titre": "kisserek passe sur le banc chez SINNERS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-15",
       "cle": "res|CCT Europe 2026 Series #16|Nuclear TigeRES",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
@@ -374,7 +382,7 @@
       }
     }
   },
-  "maj_heure": "12:54",
+  "maj_heure": "20:35",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

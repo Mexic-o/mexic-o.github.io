@@ -1,9 +1,16 @@
 {
   "maj": "2026-12-16",
-  "maj_heure": "12:54",
+  "maj_heure": "20:35",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-16",
+      "titre": "kisserek passe sur le banc chez SINNERS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-15",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
@@ -123,18 +130,6 @@
         "11:00 · FURIA vs Natus Vincere"
       ],
       "rang": 0
-    },
-    {
-      "date": "2026-12-12",
-      "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
-      "resume": "Voca gagne l'édition 4 d'ESL Challenger League Season 52, contre Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Nuke 13-6",
-        "Ancient 3-13",
-        "Dust2 19-15"
-      ]
     }
   ],
   "matchs": [
