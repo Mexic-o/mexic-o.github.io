@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-15",
-  "maj_heure": "20:45",
+  "maj": "2026-12-16",
+  "maj_heure": "05:29",
   "semaine": "",
   "video": "",
   "articles": [
     {
       "date": "2026-12-15",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
-      "resume": "Du côté de l'édition 16 de CCT Europe, c'est Nuclear TigeRES qui l'emporte face à ENVY. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
+      "resume": "Nuclear TigeRES remporte l'édition 16 de CCT Europe, face à ENVY en finale. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -89,7 +89,7 @@
     {
       "date": "2026-12-13",
       "titre": "DENDELE CS remporte ESL Challenger League Season 52: South America - Cup #4",
-      "resume": "DENDELE CS gagne l'édition 4 d'ESL Challenger League Season 52, contre ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
+      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est DENDELE CS qui l'emporte face à ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -140,6 +140,12 @@
   "matchs": [
     {
       "groupe": "En cours",
+      "jour": "2026-12-16",
+      "equipes": "eXTREMESLAND 2026",
+      "tournoi": "jusqu'au 20 décembre · Shanghai"
+    },
+    {
+      "groupe": "En cours",
       "jour": "2026-12-15",
       "equipes": "IESF World Esports Championship 2026",
       "tournoi": "jusqu'au 20 décembre · Banten"
@@ -149,30 +155,6 @@
       "jour": "2026-12-15",
       "equipes": "DraculaN Season 8",
       "tournoi": "jusqu'au 20 décembre · Bucarest"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-14",
-      "equipes": "ESL Challenger League Season 52: Europe",
-      "tournoi": "jusqu'au 18 décembre"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-16",
-      "equipes": "eXTREMESLAND 2026",
-      "tournoi": "dès le 16 décembre · Shanghai"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-16",
-      "equipes": "Svenska Cupen 2026",
-      "tournoi": "dès le 16 décembre · Stockholm"
-    },
-    {
-      "groupe": "À venir",
-      "jour": "2026-12-16",
-      "equipes": "ESL Challenger League Season 52: South America",
-      "tournoi": "dès le 16 décembre"
     }
   ]
 }
