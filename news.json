@@ -1,9 +1,43 @@
 {
-  "maj": "2026-12-16",
-  "maj_heure": "23:17",
+  "maj": "2026-12-17",
+  "maj_heure": "07:12",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-17",
+      "titre": "Mise à jour CS2 du 16 décembre",
+      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
+      "categorie": "maj",
+      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "FaNg quitte Without a Roof",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "turbo, whisper +3 passent sur le banc chez BAKS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "XomA passe sur le banc chez BAKS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "Kair0s rejoint HDC LAB",
+      "resume": "",
+      "categorie": "fr"
+    },
     {
       "date": "2026-12-16",
       "titre": "kisserek passe sur le banc chez SINNERS",
@@ -80,56 +114,6 @@
       "titre": "Foxy quitte HDC LAB",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "BIG remporte Journey Winter 2026",
-      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 8-13",
-        "Cache 13-9",
-        "Dust2 16-12"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "DENDELE CS remporte ESL Challenger League Season 52: South America - Cup #4",
-      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est DENDELE CS qui l'emporte face à ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Nuke 11-13",
-        "Inferno 13-9",
-        "Mirage 22-20"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "mhN1 passe sur le banc chez Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "ADRON quitte Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
-      "resume": "1 match joué, 1 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "1w Team 1-2 G2 Esports",
-        "11:00 · FURIA vs Natus Vincere"
-      ],
-      "rang": 0
     }
   ],
   "matchs": [

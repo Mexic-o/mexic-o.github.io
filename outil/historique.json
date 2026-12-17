@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "date": "2026-12-17",
+      "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+      "titre": "Mise à jour CS2 du 16 décembre",
+      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
+      "categorie": "maj",
+      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
+    {
+      "date": "2026-12-17",
+      "cle": "tr|FaNg|Without a Roof|libre|",
+      "titre": "FaNg quitte Without a Roof",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "cle": "tr|turbo, whisper +3|BAKS|BAKS|banc",
+      "titre": "turbo, whisper +3 passent sur le banc chez BAKS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "cle": "tr|XomA|BAKS|BAKS|banc",
+      "titre": "XomA passe sur le banc chez BAKS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-17",
+      "cle": "tr|Kair0s||HDC LAB|",
+      "titre": "Kair0s rejoint HDC LAB",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-16",
       "cle": "tr|kisserek|SINNERS|SINNERS|banc",
       "titre": "kisserek passe sur le banc chez SINNERS",
@@ -195,50 +234,6 @@
         "FURIA 2-1 Team Spirit"
       ],
       "rang": 0
-    },
-    {
-      "date": "2026-12-10",
-      "cle": "tr|kyousuke et karrigan|Falcons|Falcons|banc",
-      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-10",
-      "cle": "tr|avid, twist +3|Alliance|Alliance|banc",
-      "titre": "avid, twist +3 passent sur le banc chez Alliance",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-10",
-      "cle": "tr|daps|NRG||coach parti",
-      "titre": "daps n'est plus le coach de NRG",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-10",
-      "cle": "tr|fr3nd|Wildcard|PURE|banc",
-      "titre": "fr3nd passe sur le banc chez Wildcard",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-10",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-10",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 10 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "G2 Esports 2-0 Ninjas in Pyjamas",
-        "Natus Vincere 2-0 FUT Esports"
-      ],
-      "rang": 0
     }
   ],
   "agenda": [
@@ -261,23 +256,15 @@
       "tournoi": "jusqu'au 20 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-16",
-  "collecte": "2026-12-16",
+  "maj": "2026-12-17",
+  "collecte": "2026-12-17",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-10": {
       "nom": "PGL Major Singapore 2026",
@@ -390,7 +377,7 @@
       }
     }
   },
-  "maj_heure": "23:17",
+  "maj_heure": "07:12",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
