@@ -10,6 +10,14 @@
     },
     {
       "date": "2026-12-17",
+      "cle": "tr|kyousuke et karrigan|Falcons|Falcons|banc",
+      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-17",
       "cle": "tr|FaNg|Without a Roof|libre|",
       "titre": "FaNg quitte Without a Roof",
       "resume": "",
@@ -377,7 +385,7 @@
       }
     }
   },
-  "maj_heure": "07:12",
+  "maj_heure": "16:57",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

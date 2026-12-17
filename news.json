@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-17",
-  "maj_heure": "07:12",
+  "maj_heure": "16:57",
   "semaine": "",
   "video": "",
   "articles": [
@@ -10,6 +10,13 @@
       "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
       "categorie": "maj",
       "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
     },
     {
       "date": "2026-12-17",
@@ -106,12 +113,6 @@
     {
       "date": "2026-12-14",
       "titre": "Joker passe sur le banc chez MASQ",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "Foxy quitte HDC LAB",
       "resume": "",
       "categorie": "fr"
     }
