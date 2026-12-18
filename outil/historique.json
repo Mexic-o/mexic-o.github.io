@@ -17,6 +17,30 @@
       "tier": "Tier 2"
     },
     {
+      "date": "2026-12-18",
+      "cle": "tr|1NSERT2|Honvéd Esport|Aimclub|",
+      "titre": "1NSERT2 passe de Honvéd Esport à Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-18",
+      "cle": "tr|neaLaN|NOVAQ|BASEMENT BOYS|",
+      "titre": "neaLaN passe de NOVAQ à BASEMENT BOYS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-18",
+      "cle": "tr|kr1vda|BASEMENT BOYS|libre|",
+      "titre": "kr1vda quitte BASEMENT BOYS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-17",
       "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
       "titre": "Mise à jour CS2 du 16 décembre",
@@ -344,7 +368,7 @@
       }
     }
   },
-  "maj_heure": "16:55",
+  "maj_heure": "20:06",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-18",
-  "maj_heure": "16:55",
+  "maj_heure": "20:06",
   "semaine": "",
   "video": "",
   "articles": [
@@ -14,6 +14,27 @@
     {
       "date": "2026-12-18",
       "titre": "Snax quitte GamerLegion",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "1NSERT2 passe de Honvéd Esport à Aimclub",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "neaLaN passe de NOVAQ à BASEMENT BOYS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "kr1vda quitte BASEMENT BOYS",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
@@ -89,33 +110,6 @@
         "Anubis 13-1",
         "Dust2 13-11"
       ]
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "FURIA remporte PGL Major Singapore 2026",
-      "resume": "FURIA remporte PGL Major Singapore à Kallang, face à Natus Vincere en finale. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
-      "categorie": "resultats",
-      "tier": "Tier 1",
-      "cartes": [
-        "Dust2 13-5",
-        "Ancient 13-7",
-        "Inferno 8-13",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "Classement Valve : MOUZ numéro 1",
-      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
-      "categorie": "resultats",
-      "tier": "Classement"
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "raalz quitte 9INE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": [
