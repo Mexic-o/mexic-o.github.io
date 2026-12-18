@@ -1,9 +1,23 @@
 {
-  "maj": "2026-12-17",
-  "maj_heure": "20:12",
+  "maj": "2026-12-18",
+  "maj_heure": "06:43",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-18",
+      "titre": "ksloks quitte Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "Snax quitte GamerLegion",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-17",
       "titre": "Mise à jour CS2 du 16 décembre",
@@ -55,7 +69,7 @@
     {
       "date": "2026-12-15",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
-      "resume": "Nuclear TigeRES remporte l'édition 16 de CCT Europe, face à ENVY en finale. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
+      "resume": "On commence par le dernier résultat : Nuclear TigeRES gagne l'édition 16 de CCT Europe, contre ENVY en finale. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -102,19 +116,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "ERSIN rejoint Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-14",
-      "titre": "Joker passe sur le banc chez MASQ",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": [
