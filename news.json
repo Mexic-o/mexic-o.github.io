@@ -1,9 +1,29 @@
 {
-  "maj": "2026-12-18",
-  "maj_heure": "20:06",
+  "maj": "2026-12-19",
+  "maj_heure": "06:33",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-19",
+      "titre": "Marsborne remporte CROSSFIRE Season 7",
+      "resume": "Marsborne gagne CROSSFIRE Season 7, contre regain. Victoire 3 à 1, avec Mirage, Ancient et Dust2 pour Marsborne.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Inferno 9-13",
+        "Mirage 13-10",
+        "Ancient 13-7",
+        "Dust2 13-6"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Abyssal remporte ESEA Season 59: Intermediate Division - Oceania",
+      "resume": "Du côté d'ESEA Season 59, c'est Abyssal qui l'emporte face à madlikewizards.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-18",
       "titre": "ksloks quitte Legacy",
@@ -86,30 +106,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-15",
-      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
-      "resume": "On commence par le dernier résultat : Nuclear TigeRES gagne l'édition 16 de CCT Europe, contre ENVY en finale. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 12-16",
-        "Cache 13-10",
-        "Ancient 13-10"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #15",
-      "resume": "Nuclear TigeRES remporte l'édition 15 de CCT Europe, face à UNiTY esports en finale. Victoire 2 à 1, avec Anubis et Dust2 pour Nuclear TigeRES.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 8-13",
-        "Anubis 13-1",
-        "Dust2 13-11"
-      ]
     }
   ],
   "matchs": [

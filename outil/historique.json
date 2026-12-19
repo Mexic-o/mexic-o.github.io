@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "date": "2026-12-19",
+      "cle": "res|CROSSFIRE Season 7|Marsborne",
+      "titre": "Marsborne remporte CROSSFIRE Season 7",
+      "resume": "Marsborne gagne CROSSFIRE Season 7, contre regain. Victoire 3 à 1, avec Mirage, Ancient et Dust2 pour Marsborne.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Inferno 9-13",
+        "Mirage 13-10",
+        "Ancient 13-7",
+        "Dust2 13-6"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "cle": "res|ESEA Season 59: Intermediate Division - Oceania|Abyssal",
+      "titre": "Abyssal remporte ESEA Season 59: Intermediate Division - Oceania",
+      "resume": "Du côté d'ESEA Season 59, c'est Abyssal qui l'emporte face à madlikewizards.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-18",
       "cle": "tr|ksloks|Legacy|libre|",
       "titre": "ksloks quitte Legacy",
@@ -227,32 +249,6 @@
         "11:00 · FURIA vs Natus Vincere"
       ],
       "rang": 0
-    },
-    {
-      "date": "2026-12-12",
-      "cle": "res|ESL Challenger League Season 52: North America - Cup #4|Voca",
-      "titre": "Voca remporte ESL Challenger League Season 52: North America - Cup #4",
-      "resume": "Du côté de l'édition 4 d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 2 à 1, avec Nuke et Dust2 pour Voca.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Nuke 13-6",
-        "Ancient 3-13",
-        "Dust2 19-15"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-12",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 12 décembre",
-      "resume": "2 matchs joués, 0 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "G2 Esports 0-2 Natus Vincere",
-        "FURIA 2-0 1w Team"
-      ],
-      "rang": 0
     }
   ],
   "agenda": [
@@ -275,8 +271,8 @@
       "tournoi": "jusqu'au 20 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-18",
-  "collecte": "2026-12-18",
+  "maj": "2026-12-19",
+  "collecte": "2026-12-19",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -285,34 +281,6 @@
   "video": "",
   "erreurs": [],
   "programmes": {
-    "PGL Major Singapore 2026|2026-12-11": {
-      "nom": "PGL Major Singapore 2026",
-      "jour": "2026-12-11",
-      "matchs": {
-        "FURIA|Team Spirit": {
-          "ts": 1796990400,
-          "t1": "FURIA",
-          "t2": "Team Spirit",
-          "t1_court": "FURIA",
-          "t2_court": "Team Spirit",
-          "bo": "",
-          "phase": "playoffs",
-          "s1": 2,
-          "s2": 1
-        },
-        "1w Team|Team Vitality": {
-          "ts": 1796979600,
-          "t1": "1w Team",
-          "t2": "Team Vitality",
-          "t1_court": "1w Team",
-          "t2_court": "Team Vitality",
-          "bo": "",
-          "phase": "playoffs",
-          "s1": 2,
-          "s2": 0
-        }
-      }
-    },
     "PGL Major Singapore 2026|2026-12-12": {
       "nom": "PGL Major Singapore 2026",
       "jour": "2026-12-12",
@@ -368,7 +336,7 @@
       }
     }
   },
-  "maj_heure": "20:06",
+  "maj_heure": "06:33",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
