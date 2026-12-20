@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "date": "2026-12-20",
+      "cle": "res|Svenska Cupen 2026|Alliance",
+      "titre": "Alliance remporte Svenska Cupen 2026",
+      "resume": "On commence par le dernier résultat : Alliance gagne Svenska Cupen à Stockholm, contre Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Inferno 13-8",
+        "Mirage 10-13",
+        "Ancient 13-6",
+        "Dust2 13-6"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "cle": "tr|spooke|OG|libre|",
+      "titre": "spooke quitte OG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-20",
+      "cle": "tr|superflik et Joker|MASQ|MASQ|banc",
+      "titre": "superflik et Joker passent sur le banc chez MASQ",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-19",
       "cle": "res|CROSSFIRE Season 7|Marsborne",
       "titre": "Marsborne remporte CROSSFIRE Season 7",
@@ -26,7 +55,7 @@
       "date": "2026-12-19",
       "cle": "res|ESL Challenger League Season 52: Europe|Fnatic",
       "titre": "Fnatic remporte ESL Challenger League Season 52: Europe",
-      "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
+      "resume": "Du côté d'ESL Challenger League Season 52, c'est Fnatic qui l'emporte face à magic.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -150,7 +179,7 @@
       "date": "2026-12-15",
       "cle": "res|CCT Europe 2026 Series #16|Nuclear TigeRES",
       "titre": "Nuclear TigeRES remporte CCT Europe 2026 Series #16",
-      "resume": "On commence par le dernier résultat : Nuclear TigeRES gagne l'édition 16 de CCT Europe, contre ENVY en finale. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
+      "resume": "Nuclear TigeRES gagne l'édition 16 de CCT Europe, contre ENVY. Victoire 2 à 1, avec Cache et Ancient pour Nuclear TigeRES.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -223,61 +252,6 @@
       "titre": "Foxy quitte HDC LAB",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-13",
-      "cle": "res|Journey Winter 2026|BIG",
-      "titre": "BIG remporte Journey Winter 2026",
-      "resume": "On commence par le dernier résultat : BIG gagne Journey Winter à Stockholm, contre SAW en finale. Victoire 2 à 1, avec Cache et Dust2 pour BIG.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 8-13",
-        "Cache 13-9",
-        "Dust2 16-12"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "cle": "res|ESL Challenger League Season 52: South America - Cup #4|DENDELE CS",
-      "titre": "DENDELE CS remporte ESL Challenger League Season 52: South America - Cup #4",
-      "resume": "DENDELE CS gagne l'édition 4 d'ESL Challenger League Season 52, contre ShindeN. Victoire 2 à 1, avec Inferno et Mirage pour DENDELE CS.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Nuke 11-13",
-        "Inferno 13-9",
-        "Mirage 22-20"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "cle": "tr|mhN1|Aimclub|Aimclub|banc",
-      "titre": "mhN1 passe sur le banc chez Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-13",
-      "cle": "tr|ADRON|Aimclub|libre|",
-      "titre": "ADRON quitte Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-13",
-      "cle": "prog|PGL Major Singapore 2026|2026-12-13",
-      "titre": "PGL Major Singapore 2026 · playoffs : les matchs du 13 décembre",
-      "resume": "1 match joué, 1 à venir. Heures de Paris.",
-      "categorie": "resultats",
-      "tier": "Programme",
-      "cartes": [
-        "1w Team 1-2 G2 Esports",
-        "11:00 · FURIA vs Natus Vincere"
-      ],
-      "rang": 0
     }
   ],
   "agenda": [
@@ -300,8 +274,8 @@
       "tournoi": "jusqu'au 20 décembre · Bucarest"
     }
   ],
-  "maj": "2026-12-19",
-  "collecte": "2026-12-19",
+  "maj": "2026-12-20",
+  "collecte": "2026-12-20",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -310,34 +284,6 @@
   "video": "",
   "erreurs": [],
   "programmes": {
-    "PGL Major Singapore 2026|2026-12-12": {
-      "nom": "PGL Major Singapore 2026",
-      "jour": "2026-12-12",
-      "matchs": {
-        "G2 Esports|Natus Vincere": {
-          "ts": 1797066000,
-          "t1": "G2 Esports",
-          "t2": "Natus Vincere",
-          "t1_court": "G2 Esports",
-          "t2_court": "Natus Vincere",
-          "bo": "",
-          "phase": "playoffs",
-          "s1": 0,
-          "s2": 2
-        },
-        "1w Team|FURIA": {
-          "ts": 1797076800,
-          "t1": "FURIA",
-          "t2": "1w Team",
-          "t1_court": "FURIA",
-          "t2_court": "1w Team",
-          "bo": "",
-          "phase": "playoffs",
-          "s1": 2,
-          "s2": 0
-        }
-      }
-    },
     "PGL Major Singapore 2026|2026-12-13": {
       "nom": "PGL Major Singapore 2026",
       "jour": "2026-12-13",
@@ -365,7 +311,7 @@
       }
     }
   },
-  "maj_heure": "19:39",
+  "maj_heure": "06:24",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
