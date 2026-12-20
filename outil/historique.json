@@ -24,6 +24,30 @@
     },
     {
       "date": "2026-12-20",
+      "cle": "tr|ScrunK|INFINITE|libre|",
+      "titre": "ScrunK quitte INFINITE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-20",
+      "cle": "tr|Tionix|INFINITE||coach parti",
+      "titre": "Tionix n'est plus le coach d'INFINITE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-20",
+      "cle": "tr|fr3nd|PURE|PURE|",
+      "titre": "fr3nd passe de PURE à PURE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-20",
       "cle": "tr|superflik et Joker|MASQ|MASQ|banc",
       "titre": "superflik et Joker passent sur le banc chez MASQ",
       "resume": "",
@@ -282,15 +306,7 @@
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {
     "PGL Major Singapore 2026|2026-12-13": {
       "nom": "PGL Major Singapore 2026",
@@ -319,7 +335,7 @@
       }
     }
   },
-  "maj_heure": "16:19",
+  "maj_heure": "19:41",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
