@@ -1,13 +1,48 @@
 {
   "maj": "2026-12-21",
-  "maj_heure": "07:00",
+  "maj_heure": "20:11",
   "semaine": "",
   "video": "",
   "articles": [
     {
+      "date": "2026-12-21",
+      "titre": "FURIA remporte PGL Major Singapore 2026",
+      "resume": "PGL Major Singapore, c'est terminé à Kallang : FURIA s'impose en finale contre Natus Vincere. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
+      "categorie": "resultats",
+      "tier": "Tier 1",
+      "cartes": [
+        "Dust2 13-5",
+        "Ancient 13-7",
+        "Inferno 8-13",
+        "Cache 13-4"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "BC.Game remporte eXTREMESLAND 2026",
+      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Inferno 13-2",
+        "Cache 13-8"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "HEROIC remporte DraculaN Season 8",
+      "resume": "HEROIC gagne DraculaN Season 8, contre B8. Victoire 2 à 0, avec Ancient et Nuke pour HEROIC.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Ancient 13-3",
+        "Nuke 13-7"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Alliance remporte Svenska Cupen à Stockholm, face à Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Alliance gagne Svenska Cupen, contre Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -95,27 +130,6 @@
       "titre": "Brazil remporte IESF Female World Esports Championship 2026",
       "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
       "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "titre": "ksloks quitte Legacy",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-18",
-      "titre": "Snax quitte GamerLegion",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "titre": "1NSERT2 passe de Honvéd Esport à Aimclub",
-      "resume": "",
-      "categorie": "mercato",
       "tier": "Tier 2"
     }
   ],
