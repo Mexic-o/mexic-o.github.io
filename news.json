@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-20",
-  "maj_heure": "19:41",
+  "maj": "2026-12-21",
+  "maj_heure": "07:00",
   "semaine": "",
   "video": "",
   "articles": [
     {
       "date": "2026-12-20",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "On commence par le dernier résultat : Alliance gagne Svenska Cupen à Stockholm, contre Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Alliance remporte Svenska Cupen à Stockholm, face à Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -74,7 +74,7 @@
     {
       "date": "2026-12-19",
       "titre": "Fnatic remporte ESL Challenger League Season 52: Europe",
-      "resume": "Du côté d'ESL Challenger League Season 52, c'est Fnatic qui l'emporte face à magic.",
+      "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -119,24 +119,5 @@
       "tier": "Tier 2"
     }
   ],
-  "matchs": [
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-16",
-      "equipes": "eXTREMESLAND 2026",
-      "tournoi": "jusqu'au 20 décembre · Shanghai"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-15",
-      "equipes": "IESF World Esports Championship 2026",
-      "tournoi": "jusqu'au 20 décembre · Banten"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-15",
-      "equipes": "DraculaN Season 8",
-      "tournoi": "jusqu'au 20 décembre · Bucarest"
-    }
-  ]
+  "matchs": []
 }

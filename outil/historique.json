@@ -4,7 +4,7 @@
       "date": "2026-12-20",
       "cle": "res|Svenska Cupen 2026|Alliance",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "On commence par le dernier résultat : Alliance gagne Svenska Cupen à Stockholm, contre Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Alliance remporte Svenska Cupen à Stockholm, face à Johnny Speeds en finale. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -79,7 +79,7 @@
       "date": "2026-12-19",
       "cle": "res|ESL Challenger League Season 52: Europe|Fnatic",
       "titre": "Fnatic remporte ESL Challenger League Season 52: Europe",
-      "resume": "Du côté d'ESL Challenger League Season 52, c'est Fnatic qui l'emporte face à magic.",
+      "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -224,82 +224,11 @@
         "Anubis 13-1",
         "Dust2 13-11"
       ]
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "res|PGL Major Singapore 2026|FURIA",
-      "titre": "FURIA remporte PGL Major Singapore 2026",
-      "resume": "FURIA remporte PGL Major Singapore à Kallang, face à Natus Vincere en finale. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
-      "categorie": "resultats",
-      "tier": "Tier 1",
-      "cartes": [
-        "Dust2 13-5",
-        "Ancient 13-7",
-        "Inferno 8-13",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "vrs|Nouveau classement du 7 décembre",
-      "titre": "Classement Valve : MOUZ numéro 1",
-      "resume": "Nouveau classement mondial officiel de Valve, publié le 7 décembre : MOUZ reste numéro 1, devant FURIA et Vitality. Grosse montée pour BIG, qui passe de la 32e à la 20e place.",
-      "categorie": "resultats",
-      "tier": "Classement"
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "tr|raalz|9INE|libre|",
-      "titre": "raalz quitte 9INE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "tr|ERSIN||Aimclub|",
-      "titre": "ERSIN rejoint Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "tr|Joker|MASQ|MASQ|banc",
-      "titre": "Joker passe sur le banc chez MASQ",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-14",
-      "cle": "tr|Foxy|HDC LAB|libre|",
-      "titre": "Foxy quitte HDC LAB",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
-  "agenda": [
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-16",
-      "equipes": "eXTREMESLAND 2026",
-      "tournoi": "jusqu'au 20 décembre · Shanghai"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-15",
-      "equipes": "IESF World Esports Championship 2026",
-      "tournoi": "jusqu'au 20 décembre · Banten"
-    },
-    {
-      "groupe": "En cours",
-      "jour": "2026-12-15",
-      "equipes": "DraculaN Season 8",
-      "tournoi": "jusqu'au 20 décembre · Bucarest"
-    }
-  ],
-  "maj": "2026-12-20",
-  "collecte": "2026-12-20",
+  "agenda": [],
+  "maj": "2026-12-21",
+  "collecte": "2026-12-21",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -307,35 +236,8 @@
   },
   "video": "",
   "erreurs": [],
-  "programmes": {
-    "PGL Major Singapore 2026|2026-12-13": {
-      "nom": "PGL Major Singapore 2026",
-      "jour": "2026-12-13",
-      "matchs": {
-        "FURIA|Natus Vincere": {
-          "ts": 1797156000,
-          "t1": "FURIA",
-          "t2": "Natus Vincere",
-          "t1_court": "FURIA",
-          "t2_court": "Natus Vincere",
-          "bo": "",
-          "phase": "playoffs"
-        },
-        "1w Team|G2 Esports": {
-          "ts": 1797143400,
-          "t1": "1w Team",
-          "t2": "G2 Esports",
-          "t1_court": "1w Team",
-          "t2_court": "G2 Esports",
-          "bo": "",
-          "phase": "playoffs",
-          "s1": 1,
-          "s2": 2
-        }
-      }
-    }
-  },
-  "maj_heure": "19:41",
+  "programmes": {},
+  "maj_heure": "07:00",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
