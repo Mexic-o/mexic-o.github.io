@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-21",
-  "maj_heure": "20:11",
+  "maj_heure": "23:14",
   "semaine": "",
   "video": "",
   "articles": [
@@ -20,7 +20,7 @@
     {
       "date": "2026-12-21",
       "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
+      "resume": "EXTREMESLAND, c'est terminé à Shanghai : BC.Game s'impose en finale contre TYLOO. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -38,6 +38,13 @@
         "Ancient 13-3",
         "Nuke 13-7"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "HooXi quitte Astralis",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
     },
     {
       "date": "2026-12-20",
@@ -124,13 +131,6 @@
         "Anubis 16-12",
         "Ancient 13-7"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Brazil remporte IESF Female World Esports Championship 2026",
-      "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
     }
   ],
   "matchs": []
