@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "date": "2026-12-22",
+      "cle": "tr|Staehr|Astralis|libre|",
+      "titre": "Staehr quitte Astralis",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
       "date": "2026-12-21",
       "cle": "res|PGL Major Singapore 2026|FURIA",
       "titre": "FURIA remporte PGL Major Singapore 2026",
@@ -18,7 +26,7 @@
       "date": "2026-12-21",
       "cle": "res|eXTREMESLAND 2026|BC.Game",
       "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "EXTREMESLAND, c'est terminé à Shanghai : BC.Game s'impose en finale contre TYLOO. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
+      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -50,7 +58,7 @@
       "date": "2026-12-20",
       "cle": "res|Svenska Cupen 2026|Alliance",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Alliance gagne Svenska Cupen, contre Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Du côté de Svenska Cupen, c'est Alliance qui l'emporte face à Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -255,17 +263,9 @@
     "id": "UCy5wcMtn9uzq_IUt3VgTgqQ"
   },
   "video": "",
-  "erreurs": [
-    "tournois S-Tier : HTTP Error 429: Too Many Requests",
-    "tournois A-Tier : HTTP Error 429: Too Many Requests",
-    "tournois B-Tier : HTTP Error 429: Too Many Requests",
-    "tournois C-Tier : HTTP Error 429: Too Many Requests",
-    "programme des matchs : HTTP Error 429: Too Many Requests",
-    "scène féminine : HTTP Error 429: Too Many Requests",
-    "transferts : HTTP Error 429: Too Many Requests"
-  ],
+  "erreurs": [],
   "programmes": {},
-  "maj_heure": "07:53",
+  "maj_heure": "17:59",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

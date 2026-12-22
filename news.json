@@ -1,9 +1,16 @@
 {
   "maj": "2026-12-22",
-  "maj_heure": "07:53",
+  "maj_heure": "17:59",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-22",
+      "titre": "Staehr quitte Astralis",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
     {
       "date": "2026-12-21",
       "titre": "FURIA remporte PGL Major Singapore 2026",
@@ -20,7 +27,7 @@
     {
       "date": "2026-12-21",
       "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "EXTREMESLAND, c'est terminé à Shanghai : BC.Game s'impose en finale contre TYLOO. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
+      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -49,7 +56,7 @@
     {
       "date": "2026-12-20",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Alliance gagne Svenska Cupen, contre Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Du côté de Svenska Cupen, c'est Alliance qui l'emporte face à Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -119,18 +126,6 @@
       "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
       "categorie": "resultats",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Voca remporte ESL Challenger League Season 52: North America",
-      "resume": "Du côté d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 3 à 0, avec Mirage, Anubis et Ancient pour Voca.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Mirage 13-7",
-        "Anubis 16-12",
-        "Ancient 13-7"
-      ]
     }
   ],
   "matchs": []
