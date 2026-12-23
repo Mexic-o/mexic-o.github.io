@@ -244,19 +244,11 @@
       "titre": "Kair0s rejoint HDC LAB",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-16",
-      "cle": "tr|kisserek|SINNERS|SINNERS|banc",
-      "titre": "kisserek passe sur le banc chez SINNERS",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-22",
-  "collecte": "2026-12-22",
+  "maj": "2026-12-23",
+  "collecte": "2026-12-23",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -265,7 +257,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "21:34",
+  "maj_heure": "07:21",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
