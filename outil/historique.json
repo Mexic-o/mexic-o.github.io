@@ -2,6 +2,14 @@
   "articles": [
     {
       "date": "2026-12-24",
+      "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+      "titre": "Mise à jour CS2 du 16 décembre",
+      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
+      "categorie": "maj",
+      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
+    {
+      "date": "2026-12-24",
       "cle": "tr|shadiy||PURE|",
       "titre": "shadiy rejoint PURE",
       "resume": "",
@@ -15,6 +23,13 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-24",
+      "cle": "tr|Kair0s||HDC LAB|",
+      "titre": "Kair0s rejoint HDC LAB",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-22",
@@ -226,7 +241,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "07:28",
+  "maj_heure": "17:40",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

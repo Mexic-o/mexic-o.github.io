@@ -1,9 +1,16 @@
 {
   "maj": "2026-12-24",
-  "maj_heure": "07:28",
+  "maj_heure": "17:40",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-24",
+      "titre": "Mise à jour CS2 du 16 décembre",
+      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
+      "categorie": "maj",
+      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
     {
       "date": "2026-12-24",
       "titre": "shadiy rejoint PURE",
@@ -17,6 +24,12 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Kair0s rejoint HDC LAB",
+      "resume": "",
+      "categorie": "fr"
     },
     {
       "date": "2026-12-22",
@@ -107,25 +120,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "superflik et Joker passent sur le banc chez MASQ",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Marsborne remporte CROSSFIRE Season 7",
-      "resume": "Marsborne gagne CROSSFIRE Season 7, contre regain. Victoire 3 à 1, avec Mirage, Ancient et Dust2 pour Marsborne.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 9-13",
-        "Mirage 13-10",
-        "Ancient 13-7",
-        "Dust2 13-6"
-      ]
     }
   ],
   "matchs": []
