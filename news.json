@@ -1,9 +1,23 @@
 {
-  "maj": "2026-12-23",
-  "maj_heure": "21:06",
+  "maj": "2026-12-24",
+  "maj_heure": "07:28",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-24",
+      "titre": "shadiy rejoint PURE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "0SAMAS quitte JiJieHao",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-22",
       "titre": "Staehr quitte Astralis",
@@ -112,20 +126,6 @@
         "Ancient 13-7",
         "Dust2 13-6"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Abyssal remporte ESEA Season 59: Intermediate Division - Oceania",
-      "resume": "Du côté d'ESEA Season 59, c'est Abyssal qui l'emporte face à madlikewizards.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Fnatic remporte ESL Challenger League Season 52: Europe",
-      "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
     }
   ],
   "matchs": []

@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-24",
+      "cle": "tr|shadiy||PURE|",
+      "titre": "shadiy rejoint PURE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-24",
+      "cle": "tr|0SAMAS|JiJieHao|libre|",
+      "titre": "0SAMAS quitte JiJieHao",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-22",
       "cle": "tr|Staehr|Astralis|libre|",
       "titre": "Staehr quitte Astralis",
@@ -197,58 +213,11 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
-      "titre": "Mise à jour CS2 du 16 décembre",
-      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
-      "categorie": "maj",
-      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "tr|kyousuke et karrigan|Falcons|Falcons|banc",
-      "titre": "kyousuke et karrigan passent sur le banc chez Falcons",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "tr|FaNg|Without a Roof|libre|",
-      "titre": "FaNg quitte Without a Roof",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "tr|turbo, whisper +3|BAKS|BAKS|banc",
-      "titre": "turbo, whisper +3 passent sur le banc chez BAKS",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "tr|XomA|BAKS|BAKS|banc",
-      "titre": "XomA passe sur le banc chez BAKS",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-17",
-      "cle": "tr|Kair0s||HDC LAB|",
-      "titre": "Kair0s rejoint HDC LAB",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-23",
-  "collecte": "2026-12-23",
+  "maj": "2026-12-24",
+  "collecte": "2026-12-24",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -257,7 +226,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "21:06",
+  "maj_heure": "07:28",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
