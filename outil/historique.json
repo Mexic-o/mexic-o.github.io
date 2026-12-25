@@ -1,6 +1,52 @@
 {
   "articles": [
     {
+      "date": "2026-12-25",
+      "cle": "tr|HUASOPEEK||Legacy|",
+      "titre": "HUASOPEEK rejoint Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-25",
+      "cle": "tr|n1ssim|Legacy|libre|",
+      "titre": "n1ssim quitte Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-25",
+      "cle": "tr|Keoz|GenOne|libre|",
+      "titre": "Keoz quitte GenOne",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-25",
+      "cle": "tr|Jee|TYLOO|TYLOO|banc",
+      "titre": "Jee passe sur le banc chez TYLOO",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-25",
+      "cle": "tr|Ex3rcice et Chuckyy||GenOne|",
+      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-25",
+      "cle": "tr|JACKZ||GenOne|coach",
+      "titre": "JACKZ devient le coach de GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-24",
       "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
       "titre": "Mise à jour CS2 du 16 décembre",
@@ -188,51 +234,11 @@
       "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
       "categorie": "resultats",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "cle": "tr|ksloks|Legacy|libre|",
-      "titre": "ksloks quitte Legacy",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-18",
-      "cle": "tr|Snax|GamerLegion|libre|",
-      "titre": "Snax quitte GamerLegion",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "cle": "tr|1NSERT2|Honvéd Esport|Aimclub|",
-      "titre": "1NSERT2 passe de Honvéd Esport à Aimclub",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "cle": "tr|neaLaN|NOVAQ|BASEMENT BOYS|",
-      "titre": "neaLaN passe de NOVAQ à BASEMENT BOYS",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-18",
-      "cle": "tr|kr1vda|BASEMENT BOYS|libre|",
-      "titre": "kr1vda quitte BASEMENT BOYS",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-24",
-  "collecte": "2026-12-24",
+  "maj": "2026-12-25",
+  "collecte": "2026-12-25",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -241,7 +247,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "21:07",
+  "maj_heure": "07:31",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

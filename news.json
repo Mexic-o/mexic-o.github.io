@@ -1,9 +1,49 @@
 {
-  "maj": "2026-12-24",
-  "maj_heure": "21:07",
+  "maj": "2026-12-25",
+  "maj_heure": "07:31",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-25",
+      "titre": "HUASOPEEK rejoint Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "n1ssim quitte Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Keoz quitte GenOne",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Jee passe sur le banc chez TYLOO",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "JACKZ devient le coach de GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
     {
       "date": "2026-12-24",
       "titre": "Mise à jour CS2 du 16 décembre",
@@ -72,54 +112,6 @@
         "Ancient 13-3",
         "Nuke 13-7"
       ]
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "HooXi quitte Astralis",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Du côté de Svenska Cupen, c'est Alliance qui l'emporte face à Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 13-8",
-        "Mirage 10-13",
-        "Ancient 13-6",
-        "Dust2 13-6"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "spooke quitte OG",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "ScrunK quitte INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "Tionix n'est plus le coach d'INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "titre": "fr3nd passe de PURE à PURE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": []
