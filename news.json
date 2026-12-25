@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-25",
-  "maj_heure": "07:31",
+  "maj_heure": "17:44",
   "semaine": "",
   "video": "",
   "articles": [
@@ -14,6 +14,13 @@
     {
       "date": "2026-12-25",
       "titre": "n1ssim quitte Legacy",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-25",
+      "titre": "ksloks quitte Legacy",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
@@ -100,17 +107,6 @@
       "cartes": [
         "Inferno 13-2",
         "Cache 13-8"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "HEROIC remporte DraculaN Season 8",
-      "resume": "HEROIC gagne DraculaN Season 8, contre B8. Victoire 2 à 0, avec Ancient et Nuke pour HEROIC.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 13-3",
-        "Nuke 13-7"
       ]
     }
   ],
