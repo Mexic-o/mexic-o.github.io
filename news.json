@@ -1,9 +1,30 @@
 {
   "maj": "2026-12-26",
-  "maj_heure": "07:18",
+  "maj_heure": "16:50",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-26",
+      "titre": "Brazil remporte IESF Female World Esports Championship 2026",
+      "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "zont1x passe sur le banc chez Spirit",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "pr1metapz quitte OG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
     {
       "date": "2026-12-25",
       "titre": "HUASOPEEK rejoint Legacy",
@@ -77,37 +98,6 @@
       "titre": "Kair0s rejoint HDC LAB",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-22",
-      "titre": "Staehr quitte Astralis",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "FURIA remporte PGL Major Singapore 2026",
-      "resume": "PGL Major Singapore, c'est terminé à Kallang : FURIA s'impose en finale contre Natus Vincere. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
-      "categorie": "resultats",
-      "tier": "Tier 1",
-      "cartes": [
-        "Dust2 13-5",
-        "Ancient 13-7",
-        "Inferno 8-13",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 13-2",
-        "Cache 13-8"
-      ]
     }
   ],
   "matchs": []

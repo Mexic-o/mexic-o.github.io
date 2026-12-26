@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "date": "2026-12-26",
+      "cle": "res|IESF Female World Esports Championship 2026|Brazil",
+      "titre": "Brazil remporte IESF Female World Esports Championship 2026",
+      "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-26",
+      "cle": "tr|zont1x|Spirit|Spirit|banc",
+      "titre": "zont1x passe sur le banc chez Spirit",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-26",
+      "cle": "tr|pr1metapz|OG|libre|",
+      "titre": "pr1metapz quitte OG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
       "date": "2026-12-25",
       "cle": "tr|HUASOPEEK||Legacy|",
       "titre": "HUASOPEEK rejoint Legacy",
@@ -111,7 +135,7 @@
       "date": "2026-12-21",
       "cle": "res|eXTREMESLAND 2026|BC.Game",
       "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
+      "resume": "EXTREMESLAND, c'est terminé à Shanghai : BC.Game s'impose en finale contre TYLOO. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -143,7 +167,7 @@
       "date": "2026-12-20",
       "cle": "res|Svenska Cupen 2026|Alliance",
       "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Du côté de Svenska Cupen, c'est Alliance qui l'emporte face à Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
+      "resume": "Alliance gagne Svenska Cupen, contre Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -204,7 +228,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "07:18",
+  "maj_heure": "16:50",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
