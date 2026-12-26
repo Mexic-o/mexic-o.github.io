@@ -191,62 +191,11 @@
       "titre": "superflik et Joker passent sur le banc chez MASQ",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-19",
-      "cle": "res|CROSSFIRE Season 7|Marsborne",
-      "titre": "Marsborne remporte CROSSFIRE Season 7",
-      "resume": "Marsborne gagne CROSSFIRE Season 7, contre regain. Victoire 3 à 1, avec Mirage, Ancient et Dust2 pour Marsborne.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 9-13",
-        "Mirage 13-10",
-        "Ancient 13-7",
-        "Dust2 13-6"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "cle": "res|ESEA Season 59: Intermediate Division - Oceania|Abyssal",
-      "titre": "Abyssal remporte ESEA Season 59: Intermediate Division - Oceania",
-      "resume": "Du côté d'ESEA Season 59, c'est Abyssal qui l'emporte face à madlikewizards.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-19",
-      "cle": "res|ESL Challenger League Season 52: Europe|Fnatic",
-      "titre": "Fnatic remporte ESL Challenger League Season 52: Europe",
-      "resume": "Fnatic gagne ESL Challenger League Season 52, contre magic.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-19",
-      "cle": "res|ESL Challenger League Season 52: North America|Voca",
-      "titre": "Voca remporte ESL Challenger League Season 52: North America",
-      "resume": "Du côté d'ESL Challenger League Season 52, c'est Voca qui l'emporte face à Life's A Game. Victoire 3 à 0, avec Mirage, Anubis et Ancient pour Voca.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Mirage 13-7",
-        "Anubis 16-12",
-        "Ancient 13-7"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "cle": "res|IESF Female World Esports Championship 2026|Brazil",
-      "titre": "Brazil remporte IESF Female World Esports Championship 2026",
-      "resume": "Côté scène féminine, Brazil remporte IESF Female World Esports Championship, face à Poland en finale.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-25",
-  "collecte": "2026-12-25",
+  "maj": "2026-12-26",
+  "collecte": "2026-12-26",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -255,7 +204,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "21:02",
+  "maj_heure": "07:18",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
