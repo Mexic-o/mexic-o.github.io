@@ -162,64 +162,11 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "res|Svenska Cupen 2026|Alliance",
-      "titre": "Alliance remporte Svenska Cupen 2026",
-      "resume": "Alliance gagne Svenska Cupen, contre Johnny Speeds. Victoire 3 à 1, avec Inferno, Ancient et Dust2 pour Alliance.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 13-8",
-        "Mirage 10-13",
-        "Ancient 13-6",
-        "Dust2 13-6"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "tr|spooke|OG|libre|",
-      "titre": "spooke quitte OG",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "tr|ScrunK|INFINITE|libre|",
-      "titre": "ScrunK quitte INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "tr|Tionix|INFINITE||coach parti",
-      "titre": "Tionix n'est plus le coach d'INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "tr|fr3nd|PURE|PURE|",
-      "titre": "fr3nd passe de PURE à PURE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-20",
-      "cle": "tr|superflik et Joker|MASQ|MASQ|banc",
-      "titre": "superflik et Joker passent sur le banc chez MASQ",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-26",
-  "collecte": "2026-12-26",
+  "maj": "2026-12-27",
+  "collecte": "2026-12-27",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -228,7 +175,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "20:02",
+  "maj_heure": "07:04",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
