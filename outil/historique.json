@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "date": "2026-12-28",
+      "cle": "res|ESEA Season 59: North American Finals|Marsborne",
+      "titre": "Marsborne remporte ESEA Season 59: North American Finals",
+      "resume": "Marsborne gagne ESEA Season 59, contre FarmVille. Victoire 2 à 0, avec Dust2 et Inferno pour Marsborne.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Dust2 13-8",
+        "Inferno 13-5"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "cle": "res|Svenska Cupen 2026|Alliance",
       "titre": "Alliance remporte Svenska Cupen 2026",
@@ -162,57 +174,11 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-21",
-      "cle": "res|PGL Major Singapore 2026|FURIA",
-      "titre": "FURIA remporte PGL Major Singapore 2026",
-      "resume": "PGL Major Singapore, c'est terminé à Kallang : FURIA s'impose en finale contre Natus Vincere. Victoire 3 à 1, avec Dust2, Ancient et Cache pour FURIA. C'est son quatrième titre de l'année.",
-      "categorie": "resultats",
-      "tier": "Tier 1",
-      "cartes": [
-        "Dust2 13-5",
-        "Ancient 13-7",
-        "Inferno 8-13",
-        "Cache 13-4"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "cle": "res|eXTREMESLAND 2026|BC.Game",
-      "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "EXTREMESLAND, c'est terminé à Shanghai : BC.Game s'impose en finale contre TYLOO. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 13-2",
-        "Cache 13-8"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "cle": "res|DraculaN Season 8|HEROIC",
-      "titre": "HEROIC remporte DraculaN Season 8",
-      "resume": "HEROIC gagne DraculaN Season 8, contre B8. Victoire 2 à 0, avec Ancient et Nuke pour HEROIC.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 13-3",
-        "Nuke 13-7"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "cle": "tr|HooXi|Astralis|libre|",
-      "titre": "HooXi quitte Astralis",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-27",
-  "collecte": "2026-12-27",
+  "maj": "2026-12-28",
+  "collecte": "2026-12-28",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -221,7 +187,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "20:02",
+  "maj_heure": "08:01",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",

@@ -1,9 +1,20 @@
 {
-  "maj": "2026-12-27",
-  "maj_heure": "20:02",
+  "maj": "2026-12-28",
+  "maj_heure": "08:01",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-28",
+      "titre": "Marsborne remporte ESEA Season 59: North American Finals",
+      "resume": "Marsborne gagne ESEA Season 59, contre FarmVille. Victoire 2 à 0, avec Dust2 et Inferno pour Marsborne.",
+      "categorie": "resultats",
+      "tier": "Tier 2",
+      "cartes": [
+        "Dust2 13-8",
+        "Inferno 13-5"
+      ]
+    },
     {
       "date": "2026-12-27",
       "titre": "Alliance remporte Svenska Cupen 2026",
@@ -100,12 +111,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-25",
-      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": []
