@@ -1,6 +1,6 @@
 {
   "maj": "2026-12-30",
-  "maj_heure": "20:46",
+  "maj_heure": "21:54",
   "semaine": "",
   "video": "",
   "articles": [
@@ -49,6 +49,13 @@
     {
       "date": "2026-12-30",
       "titre": "SYPH0 passe de Nemiga à Spirit",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-30",
+      "titre": "Staehr quitte Astralis",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
@@ -120,13 +127,6 @@
         "Ancient 13-3",
         "Nuke 13-7"
       ]
-    },
-    {
-      "date": "2026-12-28",
-      "titre": "Blytz et ScrunK quittent INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
     }
   ],
   "matchs": []
