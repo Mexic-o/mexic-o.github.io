@@ -4,7 +4,7 @@
       "date": "2026-12-31",
       "cle": "res|VOID Masters 2026|Lynn Vision",
       "titre": "Lynn Vision remporte VOID Masters 2026",
-      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
+      "resume": "Lynn Vision gagne VOID Masters, contre 5star.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -12,6 +12,14 @@
       "date": "2026-12-31",
       "cle": "tr|alex666|B8|B8|banc",
       "titre": "alex666 passe sur le banc chez B8",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|insani|MIBR|libre|",
+      "titre": "insani quitte MIBR",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
@@ -36,6 +44,14 @@
       "date": "2026-12-31",
       "cle": "tr|pepe|Bounty Hunters|libre|",
       "titre": "pepe quitte Bounty Hunters",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|dexter|Off Chops||retraite",
+      "titre": "dexter prend sa retraite",
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
@@ -78,7 +94,7 @@
       "date": "2026-12-30",
       "cle": "res|European Pro League Series 11|Fire Flux",
       "titre": "Fire Flux remporte European Pro League Series 11",
-      "resume": "Fire Flux gagne European Pro League Series 11, contre Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
+      "resume": "Du côté d'European Pro League Series 11, c'est Fire Flux qui l'emporte face à Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -343,7 +359,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "07:54",
+  "maj_heure": "22:03",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
