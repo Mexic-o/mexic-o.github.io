@@ -1,9 +1,62 @@
 {
-  "maj": "2026-12-30",
-  "maj_heure": "21:54",
+  "maj": "2026-12-31",
+  "maj_heure": "07:54",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2026-12-31",
+      "titre": "Lynn Vision remporte VOID Masters 2026",
+      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "alex666 passe sur le banc chez B8",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "cadiaN et pr1metapz quittent OG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "deeN quitte MOUZ NXT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "pepe quitte Bounty Hunters",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Katkame, lucaZ +3 quittent Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Dafra1D quitte Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "VdaK1NG n'est plus le coach de Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
     {
       "date": "2026-12-30",
       "titre": "LUNTIKI remporte CyberClash Season 3",
@@ -19,7 +72,7 @@
     {
       "date": "2026-12-30",
       "titre": "Fire Flux remporte European Pro League Series 11",
-      "resume": "Du côté d'European Pro League Series 11, c'est Fire Flux qui l'emporte face à Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
+      "resume": "Fire Flux gagne European Pro League Series 11, contre Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -59,74 +112,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "n1ssim rejoint paiN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "saffee passe sur le banc chez paiN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "noway et chelo quittent Imperial",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "ivz quitte ShindeN",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "Blytz quitte INFINITE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-28",
-      "titre": "Marsborne remporte ESEA Season 59: North American Finals",
-      "resume": "Marsborne gagne ESEA Season 59, contre FarmVille. Victoire 2 à 0, avec Dust2 et Inferno pour Marsborne.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Dust2 13-8",
-        "Inferno 13-5"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "titre": "BC.Game remporte eXTREMESLAND 2026",
-      "resume": "BC.Game remporte eXTREMESLAND à Shanghai, face à TYLOO en finale. Victoire 2 à 0, avec Inferno et Cache pour BC.Game.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Inferno 13-2",
-        "Cache 13-8"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "titre": "HEROIC remporte DraculaN Season 8",
-      "resume": "Du côté de DraculaN Season 8, c'est HEROIC qui l'emporte face à B8. Victoire 2 à 0, avec Ancient et Nuke pour HEROIC.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 13-3",
-        "Nuke 13-7"
-      ]
     }
   ],
   "matchs": []

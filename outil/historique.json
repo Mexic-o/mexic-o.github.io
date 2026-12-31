@@ -1,6 +1,67 @@
 {
   "articles": [
     {
+      "date": "2026-12-31",
+      "cle": "res|VOID Masters 2026|Lynn Vision",
+      "titre": "Lynn Vision remporte VOID Masters 2026",
+      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
+      "categorie": "resultats",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|alex666|B8|B8|banc",
+      "titre": "alex666 passe sur le banc chez B8",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|cadiaN et pr1metapz|OG|libre|",
+      "titre": "cadiaN et pr1metapz quittent OG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|deeN|MOUZ NXT|libre|",
+      "titre": "deeN quitte MOUZ NXT",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|pepe|Bounty Hunters|libre|",
+      "titre": "pepe quitte Bounty Hunters",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|Katkame, lucaZ +3|Vitality Academy|libre|",
+      "titre": "Katkame, lucaZ +3 quittent Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|Dafra1D|Vitality Academy|libre|",
+      "titre": "Dafra1D quitte Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2026-12-31",
+      "cle": "tr|VdaK1NG|Vitality Academy||coach parti",
+      "titre": "VdaK1NG n'est plus le coach de Vitality Academy",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-30",
       "cle": "res|CyberClash Season 3|LUNTIKI",
       "titre": "LUNTIKI remporte CyberClash Season 3",
@@ -17,7 +78,7 @@
       "date": "2026-12-30",
       "cle": "res|European Pro League Series 11|Fire Flux",
       "titre": "Fire Flux remporte European Pro League Series 11",
-      "resume": "Du côté d'European Pro League Series 11, c'est Fire Flux qui l'emporte face à Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
+      "resume": "Fire Flux gagne European Pro League Series 11, contre Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -269,42 +330,11 @@
       "titre": "JACKZ devient le coach de GenOne",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-24",
-      "cle": "maj|https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
-      "titre": "Mise à jour CS2 du 16 décembre",
-      "resume": "Côté jeu, mise à jour de CS2 le 16 décembre, avec des retouches sur Mirage, Inferno et Cache.",
-      "categorie": "maj",
-      "lien": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
-    },
-    {
-      "date": "2026-12-24",
-      "cle": "tr|shadiy||PURE|",
-      "titre": "shadiy rejoint PURE",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-24",
-      "cle": "tr|0SAMAS|JiJieHao|libre|",
-      "titre": "0SAMAS quitte JiJieHao",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-24",
-      "cle": "tr|Kair0s||HDC LAB|",
-      "titre": "Kair0s rejoint HDC LAB",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-30",
-  "collecte": "2026-12-30",
+  "maj": "2026-12-31",
+  "collecte": "2026-12-31",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -313,7 +343,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "21:54",
+  "maj_heure": "07:54",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
