@@ -1,13 +1,46 @@
 {
-  "maj": "2026-12-31",
-  "maj_heure": "22:03",
+  "maj": "2027-01-01",
+  "maj_heure": "08:19",
   "semaine": "",
   "video": "",
   "articles": [
     {
+      "date": "2027-01-01",
+      "titre": "kraghen quitte 9INE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "JTR n'est plus le coach de FOKUS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "Lacerda, rw +2 rejoignent Bounty Hunters",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "splawik n'est plus le coach de Wildcard",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "bodyy quitte OG",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-31",
       "titre": "Lynn Vision remporte VOID Masters 2026",
-      "resume": "Lynn Vision gagne VOID Masters, contre 5star.",
+      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -64,54 +97,6 @@
       "titre": "Dafra1D quitte Vitality Academy",
       "resume": "",
       "categorie": "fr"
-    },
-    {
-      "date": "2026-12-31",
-      "titre": "VdaK1NG n'est plus le coach de Vitality Academy",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "LUNTIKI remporte CyberClash Season 3",
-      "resume": "LUNTIKI remporte CyberClash Season 3 à Almaty, face à Young27 en finale. Victoire 2 à 1, avec Dust2 et Cache pour LUNTIKI.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Ancient 11-13",
-        "Dust2 13-7",
-        "Cache 13-8"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "Fire Flux remporte European Pro League Series 11",
-      "resume": "Du côté d'European Pro League Series 11, c'est Fire Flux qui l'emporte face à Natus Vincere Junior. Victoire 3 à 0, avec Anubis, Mirage et Inferno pour Fire Flux.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 16-14",
-        "Mirage 13-10",
-        "Inferno 13-9"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "LUNTIKI remporte LG UltraGear 1000Hz Cup",
-      "resume": "LUNTIKI gagne LG UltraGear 1000Hz Cup, contre Young27. Victoire 2 à 0, avec Anubis et Dust2 pour LUNTIKI.",
-      "categorie": "resultats",
-      "tier": "Tier 2",
-      "cartes": [
-        "Anubis 13-8",
-        "Dust2 13-10"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "titre": "Shi Fen Tian remporte Douyu Yuyao Mei Jor",
-      "resume": "Côté scène féminine, Shi Fen Tian remporte Douyu Yuyao Mei Jor, face à PLMM en finale.",
-      "categorie": "resultats",
-      "tier": "Tier 2"
     }
   ],
   "matchs": []

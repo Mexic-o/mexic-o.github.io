@@ -1,10 +1,48 @@
 {
   "articles": [
     {
+      "date": "2027-01-01",
+      "cle": "tr|kraghen|9INE|libre|",
+      "titre": "kraghen quitte 9INE",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "cle": "tr|JTR|FOKUS||coach parti",
+      "titre": "JTR n'est plus le coach de FOKUS",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "cle": "tr|Lacerda, rw +2||Bounty Hunters|",
+      "titre": "Lacerda, rw +2 rejoignent Bounty Hunters",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 2"
+    },
+    {
+      "date": "2027-01-01",
+      "cle": "tr|splawik|Wildcard||coach parti",
+      "titre": "splawik n'est plus le coach de Wildcard",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2027-01-01",
+      "cle": "tr|bodyy|OG|libre|",
+      "titre": "bodyy quitte OG",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-31",
       "cle": "res|VOID Masters 2026|Lynn Vision",
       "titre": "Lynn Vision remporte VOID Masters 2026",
-      "resume": "Lynn Vision gagne VOID Masters, contre 5star.",
+      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -292,65 +330,11 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|HUASOPEEK||Legacy|",
-      "titre": "HUASOPEEK rejoint Legacy",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|n1ssim|Legacy|libre|",
-      "titre": "n1ssim quitte Legacy",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|ksloks|Legacy|libre|",
-      "titre": "ksloks quitte Legacy",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 1"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|Keoz|GenOne|libre|",
-      "titre": "Keoz quitte GenOne",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|Jee|TYLOO|TYLOO|banc",
-      "titre": "Jee passe sur le banc chez TYLOO",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|Ex3rcice et Chuckyy||GenOne|",
-      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-25",
-      "cle": "tr|JACKZ||GenOne|coach",
-      "titre": "JACKZ devient le coach de GenOne",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "agenda": [],
-  "maj": "2026-12-31",
-  "collecte": "2026-12-31",
+  "maj": "2027-01-01",
+  "collecte": "2027-01-01",
   "envoi_en_attente": false,
   "chaine": {
     "handle": "@Mexic_Original",
@@ -359,7 +343,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "22:03",
+  "maj_heure": "08:19",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
