@@ -1,9 +1,16 @@
 {
   "maj": "2027-01-01",
-  "maj_heure": "08:19",
+  "maj_heure": "18:36",
   "semaine": "",
   "video": "",
   "articles": [
+    {
+      "date": "2027-01-01",
+      "titre": "gr1ks passe sur le banc chez BIG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
     {
       "date": "2027-01-01",
       "titre": "kraghen quitte 9INE",
@@ -38,9 +45,21 @@
       "categorie": "fr"
     },
     {
+      "date": "2027-01-01",
+      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2027-01-01",
+      "titre": "JACKZ devient le coach de GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-31",
       "titre": "Lynn Vision remporte VOID Masters 2026",
-      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
+      "resume": "Lynn Vision gagne VOID Masters, contre 5star.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -78,25 +97,6 @@
       "resume": "",
       "categorie": "mercato",
       "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-31",
-      "titre": "dexter prend sa retraite",
-      "resume": "",
-      "categorie": "mercato",
-      "tier": "Tier 2"
-    },
-    {
-      "date": "2026-12-31",
-      "titre": "Katkame, lucaZ +3 quittent Vitality Academy",
-      "resume": "",
-      "categorie": "fr"
-    },
-    {
-      "date": "2026-12-31",
-      "titre": "Dafra1D quitte Vitality Academy",
-      "resume": "",
-      "categorie": "fr"
     }
   ],
   "matchs": []

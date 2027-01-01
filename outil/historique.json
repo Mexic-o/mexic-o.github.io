@@ -2,6 +2,14 @@
   "articles": [
     {
       "date": "2027-01-01",
+      "cle": "tr|gr1ks|BIG|BIG|banc",
+      "titre": "gr1ks passe sur le banc chez BIG",
+      "resume": "",
+      "categorie": "mercato",
+      "tier": "Tier 1"
+    },
+    {
+      "date": "2027-01-01",
       "cle": "tr|kraghen|9INE|libre|",
       "titre": "kraghen quitte 9INE",
       "resume": "",
@@ -39,10 +47,24 @@
       "categorie": "fr"
     },
     {
+      "date": "2027-01-01",
+      "cle": "tr|Ex3rcice et Chuckyy||GenOne|",
+      "titre": "Ex3rcice et Chuckyy rejoignent GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
+      "date": "2027-01-01",
+      "cle": "tr|JACKZ||GenOne|coach",
+      "titre": "JACKZ devient le coach de GenOne",
+      "resume": "",
+      "categorie": "fr"
+    },
+    {
       "date": "2026-12-31",
       "cle": "res|VOID Masters 2026|Lynn Vision",
       "titre": "Lynn Vision remporte VOID Masters 2026",
-      "resume": "Du côté de VOID Masters, c'est Lynn Vision qui l'emporte face à 5star.",
+      "resume": "Lynn Vision gagne VOID Masters, contre 5star.",
       "categorie": "resultats",
       "tier": "Tier 2"
     },
@@ -145,7 +167,7 @@
       "date": "2026-12-30",
       "cle": "res|LG UltraGear 1000Hz Cup|LUNTIKI",
       "titre": "LUNTIKI remporte LG UltraGear 1000Hz Cup",
-      "resume": "LUNTIKI gagne LG UltraGear 1000Hz Cup, contre Young27. Victoire 2 à 0, avec Anubis et Dust2 pour LUNTIKI.",
+      "resume": "Du côté de LG UltraGear 1000Hz Cup, c'est LUNTIKI qui l'emporte face à Young27. Victoire 2 à 0, avec Anubis et Dust2 pour LUNTIKI.",
       "categorie": "resultats",
       "tier": "Tier 2",
       "cartes": [
@@ -343,7 +365,7 @@
   "video": "",
   "erreurs": [],
   "programmes": {},
-  "maj_heure": "08:19",
+  "maj_heure": "18:36",
   "discord": [
     "res|Team Vitality|Natus Vincere|1793123400",
     "quali|PGL/2026/Masters",
